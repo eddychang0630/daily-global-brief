@@ -1,0 +1,176 @@
+{
+  "date": "2026-12-10",
+  "executive_summary": "今日全球局勢聚焦聯準會無預警升息衝擊全球金融市場、台積電11月營收因強勁AI需求大增64%，以及輝達面臨財務與海外調查風暴。",
+  "top_highlights": [
+    "美國聯準會宣布升息至4.25%，引發全球股市波動與華爾街對後續走向的分歧。",
+    "台積電受惠於強勁的AI晶片需求，11月合併營收較去年同期大幅成長64%。",
+    "輝達因內部合規與執行長薪酬爭議延遲財報發布，並面臨美國司法部傳票調查。"
+  ],
+  "sections": [
+    {
+      "category_id": "disasters",
+      "items": [
+        {
+          "title": "加州發生規模5.6有感地震造成千戶斷電",
+          "summary": "美國加州北部地區遭到規模5.6的地震搖晃，當地傳出零星受傷報告，並導致數千戶居民面臨斷電與基礎設施受損。",
+          "why_it_matters": "地震頻發對當地居民生活與區域供電穩定造成考驗，也再度引起美西基礎設施防災準備的關注。",
+          "region_tag": "美國",
+          "source_name": "KCRA",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaE5qTjNubERTdHVBSWNjc0JST3doQy1iMDVsOUc5c2NXYWdCaFdlWldEZl9xVWJpcUs1VGYyajQwN1ViVTNMU1NrME9pNFVVMUVlel91enBUbXRXTGg1dEt5a2FFelJBSldRMTg1TW9HVjB1SnZsVDdMZTNFY2RCaXpkdVFnX2hTd3FZ?oc=5",
+          "importance": 4
+        },
+        {
+          "title": "南極海嶺發生規模5.9強震無立即災情",
+          "summary": "美國地質調查局（USGS）與全球災害警報系統指出，西印度洋-南極海嶺發生規模5.9的地震，深度為10公里，目前暫未傳出重大災情。",
+          "why_it_matters": "雖然發生在人煙罕至的海域，但高強度地震仍需持續監控是否引發潛在的海洋地質與航運連鎖反應。",
+          "region_tag": "全球",
+          "source_name": "USGS",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh7x",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "category_id": "geopolitics",
+      "items": [
+        {
+          "title": "以色列新政府即將宣誓就職展開政權交接",
+          "summary": "以色列國會預計於當地時間週四針對由艾森科特領導的新政府進行信任投票，以正式取代納坦雅胡政權並重組內閣。",
+          "why_it_matters": "政權更迭可能對中東局勢、對伊朗政策以及國內司法改革走向帶來結構性轉變。",
+          "region_tag": "中東",
+          "source_name": "NPR World",
+          "url": "https://www.npr.org/2026/12/10/g-s1-158611/up-first-newsletter-government-funding-inflation-interest-rates-gadi-eisenkot-israel",
+          "importance": 5
+        },
+        {
+          "title": "普丁宣布將在加里寧格勒部署升級版軍事資產",
+          "summary": "俄羅斯總統普丁在年度記者會與戰略談話中指出，俄方將在飛地加里寧格勒部署升級後的軍事裝備，並重申安全保障立場。",
+          "why_it_matters": "此舉加劇了歐洲與北約之間的緊張關係，升高了區域地緣政治對峙與安全風險。",
+          "region_tag": "歐盟",
+          "source_name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/10/russia-to-deploy-upgraded-military-assets-in-kaliningrad-putin?traffic_source=rss",
+          "importance": 4
+        },
+        {
+          "title": "歐盟成員國達成協議加速軍事跨境移動",
+          "summary": "面對來自俄羅斯的潛在威脅，歐盟各國正式達成一項新協議，旨在簡化並加快軍隊與防衛物資在歐洲大陸各國之間的跨境移動。",
+          "why_it_matters": "這反映出歐洲正加速整合區域防衛能力，以應對日益嚴峻的東歐地緣政治安全挑戰。",
+          "region_tag": "歐盟",
+          "source_name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/10/eu-states-agree-deal-to-fast-track-military-movement-across-europe?traffic_source=rss",
+          "importance": 4
+        }
+      ]
+    },
+    {
+      "category_id": "ai_models",
+      "items": [
+        {
+          "title": "傳DeepSeek考慮推動2,500億美元估值IPO",
+          "summary": "知情人士透露，中國AI新創獨角獸DeepSeek正積極考慮進行規模龐大的首次公開募股，估值上看2,500億美元，最快可能於2月初提交申請。",
+          "why_it_matters": "若成功上市，將成為全球AI產業融資與資本市場的重大里程碑，並凸顯中國AI模型在國際資本的影響力。",
+          "region_tag": "中國",
+          "source_name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTFVlbW5IVWRTbGdLWjQ5ejFJdGp0Tkx1Rnh2SUpSVnlpRW9pQkNCTHNRZkpuUnpid3ZINUNmWVJ3X1JuXzN0bF9BZnRTOTlKN2w4QUdoQ0Y3R25oTWtuLWlZcGlnWl9GclJWMmRoLTkzdkc2ME1Fd2FaS0hsaHc3aDFoSXZOcU5DMXVSbmdqSjZCMnFRajJfX3M3NXQ5c05NQ2ZSYkx2LXRZc2I5MEtTRTRLY1diVWZsTGlBaHlZVHVKVUU?oc=5",
+          "importance": 5
+        },
+        {
+          "title": "OpenAI與Moonshot合作強化暴力風險防範機制",
+          "summary": "OpenAI宣布與Moonshot展開合作，在ChatGPT中導入更早期的介入機制，透過聊天室警告與暫停帳號來防止暴力相關危害的發生。",
+          "why_it_matters": "各大AI巨頭正加緊落實模型安全防護與倫理治理，以避免生成式AI遭濫用並減緩社會對AI安全的疑慮。",
+          "region_tag": "美國",
+          "source_name": "OpenAI News",
+          "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+          "importance": 4
+        },
+        {
+          "title": "馬自達與OpenAI合作探索AI代理汽車設計",
+          "summary": "日本車廠馬自達與OpenAI展開深度合作，利用AI代理進行車輛模擬測試、改善空氣動力學設計，並優化撞擊安全組件的研發流程。",
+          "why_it_matters": "展示了生成式AI從軟體應用正式大規模跨入傳統重工業與汽車製造的核心研發環節。",
+          "region_tag": "日本",
+          "source_name": "OpenAI News",
+          "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+          "importance": 4
+        }
+      ]
+    },
+    {
+      "category_id": "tech_ai",
+      "items": [
+        {
+          "title": "Nscale因資金吃緊暫停Anthropic資料中心建案",
+          "summary": "獲得輝達支持的資料中心開發商Nscale面臨資金鏈吃緊，宣布暫停位於西維吉尼亞州的大型資料中心建設計畫，引發市場關注。",
+          "why_it_matters": "這凸顯了當前AI算力基礎設施擴張速度過快，背後伴隨著龐大的融資壓力與資金斷鏈風險。",
+          "region_tag": "美國",
+          "source_name": "WSJ",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZDhrMjhFVHZBWkVLNVBNQ1lfNUhNNjZlWUN3NjZrWFZqa0dnRHlQOVdQVEpxRl92ZjZnWER5Y2wwNmNrbFV0SlpfZWxTY1BqaVRaZUt1ME1zX2dSVzRfZjhqTG5SX191UmJOcXpCcXhudVFzUTF0cnA2TjhTOEVNcjhKY0UwRUJqVjJ2eGQ2WDVYZW5xQkhZVTdzOVRtS0lHUkdFeWZoMmdzeEQ5QmR5bjRQZw?oc=5",
+          "importance": 5
+        },
+        {
+          "title": "輝達正式推出Reflex 2技術降低全系列顯卡延遲",
+          "summary": "輝達歷經多年開發後，終於正式發表旨在降低遊戲與圖形渲染延遲的全新Reflex 2技術，首波將支援熱門遊戲《The Finals》。",
+          "why_it_matters": "有助於進一步提升GeForce RTX顯示卡在電競與高效能互動體驗上的硬體優勢。",
+          "region_tag": "美國",
+          "source_name": "The Verge",
+          "url": "https://www.theverge.com/news/1052753/nvidia-reflex-2-release-date-the-finals",
+          "importance": 4
+        }
+      ]
+    },
+    {
+      "category_id": "markets_finance",
+      "items": [
+        {
+          "title": "美國11月零售銷售成長放緩至18個月新低",
+          "summary": "根據最新數據顯示，美國11月零售銷售額微幅上升0.2%，年增率放緩至3.4%，創下18個月以來的新低水準，但假日購物潮仍持續進行。",
+          "why_it_matters": "消費動能降溫顯示高利率環境正逐漸傳導至實體經濟，牽動聯準會後續的貨幣政策走向。",
+          "region_tag": "美國",
+          "source_name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html",
+          "importance": 4
+        },
+        {
+          "title": "瑞士央行維持關鍵利率在零水位不變",
+          "summary": "瑞士國家銀行在2026年最後一次的貨幣政策會議上，決定將基準利率維持在0%不變，成為全球主要經濟體中維持零利率的代表。",
+          "why_it_matters": "在全球多數央行因通膨與經濟變數調整利率之際，瑞士的貨幣政策路徑突顯出其獨特的總經考量。",
+          "region_tag": "歐盟",
+          "source_name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/10/switzerland-snb-interest-rates-zero-fed-trump.html",
+          "importance": 3
+        },
+        {
+          "title": "博通股價大漲受惠AI晶片銷售創下強勁成長",
+          "summary": "晶片大廠博通發布強勁的財報與營運預期，受惠於人工智慧晶片銷售額在上季暴增245%，帶動股價在盤後顯著走高。",
+          "why_it_matters": "顯示除輝達外，網通與客製化AI晶片大廠的業務正迎來爆發性成長，成半導體市場亮點。",
+          "region_tag": "美國",
+          "source_name": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
+          "importance": 4
+        }
+      ]
+    },
+    {
+      "category_id": "taiwan_global",
+      "items": [
+        {
+          "title": "台積電受強勁AI需求推動11月營收年增逾六成",
+          "summary": "晶圓代工龍頭台積電公布最新營收報告，受惠於全球強勁的AI晶片需求動能，11月份合併營收較去年同期大幅躍升63.5%。",
+          "why_it_matters": "亮眼的營收表現證明全球人工智慧硬體需求依然暢旺，並進一步鞏固台灣在全球半導體供應鏈的核心地位。",
+          "region_tag": "台灣",
+          "source_name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLW9SaTlucmtqb203V0lfXzJDXzRPVVR0bTVpZHBzcUl3ZVNfZHFjQkF2a2Y0MjVzUHZubUNBb2RwYUVadnJ3eTNEQmt6RWMweFI2TTNRLTM1UHNCRFVpcGp5eWRWcUZTZUQ1bkg0am5VWWk0LUpBcTRXWThXYmdCeTgyMjhnaVBTWmJNRklGUXN3RDdYYTZKcw?oc=5",
+          "importance": 5
+        },
+        {
+          "title": "輝達揭露因Megaspeed遭傳喚並警告晶片走私案波及台灣客戶",
+          "summary": "輝達在延遲提交的財報文件中坦承遭到聯邦傳喚，並警告與Megaspeed相關的晶片走私與出口合規調查可能涉及一名位於台灣的客戶。",
+          "why_it_matters": "國際監管機構對高階AI晶片流向的審查日益嚴格，這也讓台灣供應鏈在出口合規上面臨更高關注。",
+          "region_tag": "台灣",
+          "source_name": "Fortune",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWThrMWQtT19YUFgtelpnR3BFWmxsZVJGYjJ4VlEwaWdoMUNzX2xJR0xtbWZlNzlrTDhvQjBxa3BPRG1qMjg4UzhuLXJ3Qm5sUUVYeVNRTDR1a2RvT1VUQzA2Z0YxYzh6S0NENXJUVWJhemhacHpUTlo3RzZpWWxtQkpWVQ?oc=5",
+          "importance": 5
+        }
+      ]
+    }
+  ]
+}

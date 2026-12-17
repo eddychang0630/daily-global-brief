@@ -1,0 +1,84 @@
+name: Daily Global News Briefing
+
+# 安全設計：僅允許定時排程與倉庫擁有者手動觸發，絕不對 pull_request 開放，防止外部 PR 存取 Secrets
+on:
+  schedule:
+    # UTC 23:30 = 台灣時間 (UTC+8) 每日早上 07:30
+    - cron: "30 23 * * *"
+  workflow_dispatch:
+    inputs:
+      skip_line:
+        description: "只更新靜態網頁，跳過本次 LINE 推播 (true/false)"
+        required: false
+        default: "false"
+        type: choice
+        options:
+          - "false"
+          - "true"
+
+# 最小權限原則：僅授權寫入 repository 內容（用於更新 docs/ 靜態日報）
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-global-briefing
+  cancel-in-progress: false
+
+jobs:
+  build-and-notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Run daily news curation, web generation, and LINE push
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.5-flash-lite' }}
+          LINE_CHANNEL_ACCESS_TOKEN: ${{ secrets.LINE_CHANNEL_ACCESS_TOKEN }}
+          LINE_USER_ID: ${{ secrets.LINE_USER_ID }}
+          PUBLIC_SITE_URL: ${{ vars.PUBLIC_SITE_URL || '' }}
+          TIMEZONE: "Asia/Taipei"
+        run: |
+          EXTRA_ARGS=""
+          if [ "${{ inputs.skip_line }}" = "true" ]; then
+            EXTRA_ARGS="--skip-line"
+          fi
+          python -m src.main $EXTRA_ARGS
+
+      - name: Security Gate - Verify zero secrets in docs/
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          LINE_CHANNEL_ACCESS_TOKEN: ${{ secrets.LINE_CHANNEL_ACCESS_TOKEN }}
+          LINE_USER_ID: ${{ secrets.LINE_USER_ID }}
+        run: |
+          python -m src.main --scan-only
+
+      - name: Commit and push updated static archive (docs/ only)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # 只允許提交 docs/ 靜態日報目錄，絕不使用 git add .
+          git add docs/
+          if git diff --cached --quiet; then
+            echo "No changes in docs/ to commit."
+            exit 0
+          fi
+          TODAY=$(TZ="Asia/Taipei" date +"%Y-%m-%d")
+          git commit -m "chore(brief): publish daily briefing for ${TODAY}"
+          git push

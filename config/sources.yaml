@@ -1,0 +1,157 @@
+# 每日國際新聞整理 - 新聞來源與分類設定
+# 可自由增減 RSS 連結、調整各板塊精選則數與重點關注國家
+
+settings:
+  lookback_hours: 36          # 抓取過去幾小時內的新聞（設 36 小時可避免跨時區漏掉重要事件）
+  max_items_per_feed: 12      # 每個來源最多取前幾則
+  request_timeout_sec: 15     # 單一來源抓取逾時秒數
+  min_earthquake_mag_global: 5.5   # 全球地震最低納入規模
+  min_earthquake_mag_asia: 5.0     # 台灣/日本/東亞周邊地震最低納入規模
+
+focus_regions:
+  - "美國（美股、聯準會、AI科技、外交與貿易政策）"
+  - "中國（經濟政策、製造供應鏈、美中關係與科技競爭）"
+  - "日本（央行利率、日圓匯率、地震防災、半導體材料設備）"
+  - "歐盟與英國（AI監管、歐洲央行、俄烏局勢與能源政策）"
+  - "中東（以色列、伊朗、沙烏地等：油價、航運與地緣衝突）"
+  - "印太關鍵國（韓國、印度、東南亞：半導體、供應鏈轉移與天災）"
+  - "台灣（外媒視角下的台灣、台積電與台海動態）"
+
+categories:
+  - id: disasters
+    name: "全球重大災害與極端氣候"
+    short_name: "重大災害"
+    emoji: "🌋"
+    color: "#C92A2A"
+    target_items: 2
+    description: "重大地震、海嘯、火山、極端天災、大停電或關鍵航運/能源基礎設施事故。"
+    feeds:
+      - name: "GDACS Global Disasters"
+        url: "https://www.gdacs.org/xml/rss.xml"
+        type: "rss"
+      - name: "USGS Earthquakes (M4.5+ 24h)"
+        url: "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_day.geojson"
+        type: "usgs_geojson"
+      - name: "ReliefWeb Disasters"
+        url: "https://reliefweb.int/disasters/rss.xml"
+        type: "rss"
+      - name: "Google News - Major Disasters"
+        url: "https://news.google.com/rss/search?q=(earthquake+OR+typhoon+OR+hurricane+OR+wildfire+OR+tsunami+OR+volcano)+when:1d&hl=en-US&gl=US&ceid=US:en"
+        type: "rss"
+
+  - id: geopolitics
+    name: "地緣政治與國際安全"
+    short_name: "地緣政治"
+    emoji: "🌍"
+    color: "#1D4ED8"
+    target_items: 3
+    description: "美中角力、俄烏與中東局勢、關稅與貿易制裁、大國選舉、關鍵外交與軍事動態。"
+    feeds:
+      - name: "BBC World"
+        url: "https://feeds.bbci.co.uk/news/world/rss.xml"
+        type: "rss"
+      - name: "Al Jazeera"
+        url: "https://www.aljazeera.com/xml/rss/all.xml"
+        type: "rss"
+      - name: "NPR World"
+        url: "https://feeds.npr.org/1004/rss.xml"
+        type: "rss"
+      - name: "Google News World"
+        url: "https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-US&gl=US&ceid=US:en"
+        type: "rss"
+
+  - id: ai_models
+    name: "各大 AI 模型最新動態"
+    short_name: "AI 模型"
+    emoji: "🧠"
+    color: "#BE185D"
+    target_items: 3
+    description: "專注 OpenAI (GPT/ChatGPT)、Google DeepMind (Gemini)、Anthropic (Claude)、Meta (Llama)、xAI (Grok)、DeepSeek、Qwen、Mistral 等各家新模型發布、版本更新、API/定價、開源權重與基準評測。"
+    feeds:
+      - name: "OpenAI News"
+        url: "https://openai.com/news/rss.xml"
+        type: "rss"
+      - name: "Google AI Blog"
+        url: "https://blog.google/technology/ai/rss/"
+        type: "rss"
+      - name: "Google DeepMind Blog"
+        url: "https://deepmind.google/blog/rss.xml"
+        type: "rss"
+      - name: "Hugging Face Blog"
+        url: "https://huggingface.co/blog/feed.xml"
+        type: "rss"
+      - name: "Google News - Frontier AI Models"
+        url: "https://news.google.com/rss/search?q=(OpenAI+OR+Anthropic+OR+Claude+OR+Gemini+OR+DeepSeek+OR+Grok+OR+Llama+OR+Mistral+OR+Qwen)+when:2d&hl=en-US&gl=US&ceid=US:en"
+        type: "rss"
+
+  - id: tech_ai
+    name: "科技、半導體與算力基建"
+    short_name: "科技半導體"
+    emoji: "💻"
+    color: "#6D28D9"
+    target_items: 2
+    description: "NVIDIA/TSMC/晶片與半導體供應鏈、資料中心與電力基建、大型科技公司戰略、軟硬體產品與科技監管（模型發布已歸類至 ai_models，請避免重複）。"
+    feeds:
+      - name: "TechCrunch"
+        url: "https://techcrunch.com/feed/"
+        type: "rss"
+      - name: "The Verge"
+        url: "https://www.theverge.com/rss/index.xml"
+        type: "rss"
+      - name: "Ars Technica"
+        url: "https://feeds.arstechnica.com/arstechnica/index"
+        type: "rss"
+      - name: "Hacker News Top"
+        url: "https://hacker-news.firebaseio.com/v0/topstories.json"
+        type: "hackernews_api"
+      - name: "Google News - Semiconductors & Big Tech"
+        url: "https://news.google.com/rss/search?q=(semiconductor+OR+NVIDIA+OR+TSMC+OR+data+center+OR+chipmaker)+when:1d&hl=en-US&gl=US&ceid=US:en"
+        type: "rss"
+
+  - id: markets_finance
+    name: "美股與全球總經財經"
+    short_name: "美股財經"
+    emoji: "📈"
+    color: "#047857"
+    target_items: 3
+    description: "美股盤勢與重點財報、聯準會利率與通膨數據、日本/歐洲央行政策、匯率、油金與債市變化。"
+    feeds:
+      - name: "CNBC Top News"
+        url: "https://www.cnbc.com/id/100003114/device/rss/rss.html"
+        type: "rss"
+      - name: "CNBC Finance"
+        url: "https://www.cnbc.com/id/10000664/device/rss/rss.html"
+        type: "rss"
+      - name: "MarketWatch"
+        url: "https://feeds.content.dowjones.io/public/rss/mw_topstories"
+        type: "rss"
+      - name: "Financial Times"
+        url: "https://www.ft.com/rss/home"
+        type: "rss"
+      - name: "BBC Business"
+        url: "https://feeds.bbci.co.uk/news/business/rss.xml"
+        type: "rss"
+      - name: "Google News - US Markets & Fed"
+        url: "https://news.google.com/rss/search?q=(Wall+Street+OR+Federal+Reserve+OR+S%26P+500+OR+Nasdaq+OR+Bank+of+Japan)+when:1d&hl=en-US&gl=US&ceid=US:en"
+        type: "rss"
+
+  - id: taiwan_global
+    name: "外媒視角看台灣"
+    short_name: "外媒看台灣"
+    emoji: "🇹🇼"
+    color: "#0F766E"
+    target_items: 2
+    description: "國際媒體關注的台灣政經、台積電與科技產業、台海安全與外交動態。"
+    feeds:
+      - name: "Google News - Taiwan International"
+        url: "https://news.google.com/rss/search?q=(Taiwan+OR+TSMC)+when:2d&hl=en-US&gl=US&ceid=US:en"
+        type: "rss"
+      - name: "Google News - Taiwan Semiconductor & Strait"
+        url: "https://news.google.com/rss/search?q=(Taiwan+semiconductor+OR+TSMC+OR+Taiwan+strait)+when:2d&hl=en-US&gl=US&ceid=US:en"
+        type: "rss"
+      - name: "BBC Asia"
+        url: "https://feeds.bbci.co.uk/news/world/asia/rss.xml"
+        type: "rss"
+      - name: "Taipei Times"
+        url: "https://www.taipeitimes.com/xml/index.rss"
+        type: "rss"

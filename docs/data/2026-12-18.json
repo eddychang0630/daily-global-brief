@@ -1,32 +1,32 @@
 {
   "date": "2026-12-18",
-  "executive_summary": "台積電斥資逾兩百億美元建德州先進晶圓廠深化美台合作，同時中東局勢惡化帶動油價大漲，全球市場在歐美監管及AI算力激增下迎來總經新變局。",
+  "executive_summary": "全球地緣政治與AI產業在年底震盪加劇，中東荷姆茲海峽油輪遭襲推升能源憂慮，美光財報亮眼但股價拉回，台積電確認德州226億美元投資計畫。",
   "top_highlights": [
-    "台積電宣布斥資226億美元在德州建先進晶圓廠，外媒高度關注",
-    "美軍阿留申群島外海強震及日本311斷層緊鎖示警太平洋板塊風險",
-    "伊朗加劇荷姆茲海峽油輪襲擊推升油價，歐洲央行逆勢升息一碼"
+    "美國國會罕見推翻總統否決權，通過解密艾普斯坦檔案法案，引發華府政壇強烈震盪。",
+    "荷姆茲海峽局勢急速惡化，單日多達八艘油輪遭攻擊創下開戰以來最高紀錄。",
+    "台積電正式宣布於美國德州設立226億美元先進半導體廠區，深化在地製造佈局。"
   ],
   "sections": [
     {
       "category_id": "disasters",
       "items": [
         {
-          "title": "日本311大地震震央斷層再度鎖定，學者警示海嘯潛在威脅",
-          "summary": "科學研究指出，引發2011年東日本大地震與海嘯的東北外海板塊斷層帶已再度鎖定，意味地殼應力正在持續累積，未來再次引發強震與海嘯風險上升。",
-          "why_it_matters": "日本東北與沿海地區為全球半導體材料重要聚落，斷層重聚應變警訊攸關台日供應鏈防災。",
-          "region_tag": "日本",
-          "source_name": "Earth.com",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNM2RXTWtJVXQtWlFaODFSa3NndWJWd3NZR1hHZWgza01nbnNwUS02bjVaUV9JMmdzSVZhdUN5b1ZCcFN4ZF9BWndzSk9mU1hyT0pfbFIwN3NWTElSUXoxTlZfeXZ5RnVmbThKTFNCOXJLMzIxRS1XNkhsb25SUXktOWlWUXJBTGJUMkJueTY4Q2hyUkFC?oc=5",
-          "importance": 4
+          "title": "阿留申群島雷特群島發生5.7強震",
+          "summary": "阿拉斯加阿留申群島的雷特群島發生規模5.7地震，震源深度達146公里，目前暫無重大災損與海嘯警報傳出。",
+          "why_it_matters": "雖然該地區人煙稀少未釀成災情，但頻繁的地殼活動仍提醒太平洋火山帶周邊國家須隨時維持防災警覺。",
+          "region_tag": "美國",
+          "source_name": "GDACS",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582943",
+          "importance": 2
         },
         {
-          "title": "阿拉斯加阿留申群島發生規模5.7強震，震源深度146公里",
-          "summary": "美國地質調查局（USGS）報告，阿拉斯加阿留申群島拉特群島海域發生芮氏規模5.7地震，震源深度達146公里，太平洋海嘯警報系統隨即進行監測與評估。",
-          "why_it_matters": "環太平洋火山地震帶頻繁活動，凸顯北太平洋航線及周邊深層板塊地質構造的不穩定性。",
-          "region_tag": "全球",
-          "source_name": "USGS",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6me",
-          "importance": 3
+          "title": "內布拉斯加州提撥十萬美元補助野火消防",
+          "summary": "內布拉斯加州州長 Herbster 宣布提供超過十萬美元的專款補助，支援當地志工消防部門應對日益嚴峻的野火災害。",
+          "why_it_matters": "極端氣候導致乾旱與野火風險攀升，地方政府加碼基礎防災資源有助於提升應對突發天災的韌性。",
+          "region_tag": "美國",
+          "source_name": "Nebraska Examiner",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOM1E1Z0Rad3pyc2RzX2FYMG9nMnRBSW9sa1lReG54VVRkYXA3aXhCRFBNSWRKblg4LUtPQmJKM2RYNVZyeHBHcmw2S1h6ek9EdVc2VG0yemRFbnQ4WGoxNU9kV1F4WEc2RjBPN21sb1RreFQxZVpGMXRxZ0RwYWU3c2dIWXJpdHkwekNYelJQR1lVYUpjbzdwTkRheWlLWDJOb0tJWTJ5OFFtVklFTmtERXI0SzZhZm5VTHRjU09PMG5IcmZuVlU4dUlmS09QZw?oc=5",
+          "importance": 2
         }
       ]
     },
@@ -34,31 +34,31 @@
       "category_id": "geopolitics",
       "items": [
         {
-          "title": "以軍致命襲擊敘利亞UN設施引眾怒，多國特使促撤離緩衝區",
-          "summary": "以色列對敘利亞境內發動空襲，誤擊聯合國維持和平部隊設施造成至少4名尼泊爾籍維和人員死亡、多人受傷，聯合國安理會多國特使嚴厲譴責並要求以方自緩衝區撤軍。",
-          "why_it_matters": "衝突升級擴大以敘邊境危機，加劇中東多線作戰態勢與全球外交博弈風險。",
+          "title": "菲律賓參議院彈劾副總統薩拉成案並解除職務",
+          "summary": "菲律賓副總統薩拉·杜特蒂在彈劾審判中被參議院正式定罪並罷免，結束其副總統職務，引發政壇重大變動。",
+          "why_it_matters": "此一重大司法與政治審判將徹底重塑菲律賓國內政治版圖，並對該國未來的外交與區域安全走向產生深遠影響。",
+          "region_tag": "菲律賓",
+          "source_name": "紐約時報",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcTg1WDE5eWpPQWV4ZGpyVFdKUXlJQVB4Q0RDSmM5TmdoYmJEamhiLUtUeVRrbmNVeHZhTnBnNkJiaHZiZHRmN2VKMnh0eEtuM2UyT0ljSVpUUjV5M2NwWndidkZYdlduaDRCZ3p3REpqMXoxSmFyWHhzRUNMNXJ2T0VkdzdPZEY4c2JneVlJYXdMM0hubnpNRHRQNTFTRHFLa3p0UWFzMWdWdXM?oc=5",
+          "importance": 4
+        },
+        {
+          "title": "荷姆茲海峽單日八艘油輪遇襲創開戰最高紀錄",
+          "summary": "中東衝突急遽升溫，伊朗在二十四小時內對荷姆茲海峽發動大規模攻擊，至少擊中八艘油輪，創下美以開戰以來單日最高紀錄。",
+          "why_it_matters": "荷姆茲海峽為全球能源輸運命脈，攻擊事件激化將直接衝擊國際油價波動並威脅全球供應鏈航運安全。",
           "region_tag": "中東",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZmZYZm5FOVlCNkxCMnMxcnZfWHF3bEpJTnYtWm0tbkN3bFRyUkUtTXZIb0pnRFdEM2pzbklsRlNaYWFkZUl6b243MnpGTmlzeV9QODhuVENLTm5KdWcydHhRZkhIMUlYZFZsVHA5eWJtX1I2VUdVa3hwbWJHOHpSMndQa0dUTllXOFIwQ1dkU193Qk03bUlkZzQ3c0NGQWdjbEQwVWpFemgxYl90U1VCUnpEeUR6WW9hcWpLYjZ6d2Zydw?oc=5",
-          "importance": 4
+          "source_name": "半島電視台",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
+          "importance": 5
         },
         {
-          "title": "輝達高階AI晶片走私中國案擴大，美商務部預告起訴涉案關鍵人",
-          "summary": "美國商務部長盧特尼克在參議院聽證會證實，涉嫌將價值數十億美元輝達尖端AI晶片走私至中國的Megaspeed前高層黃愛麗絲與康偉，近期將面臨正式刑事起訴。",
-          "why_it_matters": "美國正全力防堵晶片禁令漏洞，恐牽動全球AI硬體代工與轉口貿易監管合規標準。",
-          "region_tag": "美中",
-          "source_name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/economy/2026/12/17/lutnick-says-indictment-of-alice-huang-very-soon-amid-nvidia-chip-scandal?traffic_source=rss",
+          "title": "歐盟祭出破紀錄二十億歐元罰款重懲TikTok",
+          "summary": "歐洲聯盟數位監管機構以危害青少年心理健康的「成癮性設計」為由，對短影音平台TikTok開罰高達十九億歐元並要求移除無限滾動功能。",
+          "why_it_matters": "這是歐盟數位服務法案（DSA）下最大規模的懲罰，凸顯歐洲對跨國科技巨頭演算法監管機制的持續收緊。",
+          "region_tag": "歐盟",
+          "source_name": "NPR",
+          "url": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
           "importance": 4
-        },
-        {
-          "title": "菲律賓副總統薩拉杜特蒂遭參院彈劾免職，終身不得重返政壇",
-          "summary": "菲律賓參議院彈劾法庭針對副總統薩拉·杜特蒂來源不明財產案表決有罪，正式將其免職並永久剝奪公職資格，粉碎其代表杜特蒂家族角逐下屆總統大位之企圖。",
-          "why_it_matters": "小馬可仕家族與杜特蒂家族決裂改寫印太外交版圖，影響菲律賓對美菲同盟及南海政策。",
-          "region_tag": "全球",
-          "source_name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
-          "importance": 3
         }
       ]
     },
@@ -66,31 +66,31 @@
       "category_id": "ai_models",
       "items": [
         {
-          "title": "Google推出新一代Gemini Agent，主打多步驟複雜推理與自主執行",
-          "summary": "Google發表新世代Gemini自主代理架構，標榜具備領先數步的預測性邏輯推理與跨工具自主協作能力，能主動替用戶處理多層級複雜任務並整合企業級工作流程。",
-          "why_it_matters": "AI競賽由純文本生成邁向自主代理（Agents），將全面重塑企業軟體架構與工作自動化生態。",
+          "title": "OpenAI 推出全新 GPT-6.3 Astra 模型加速營收",
+          "summary": "為應對年底前強勁的商業化與營收成長壓力，OpenAI 正式發表最新一代的 GPT-6.3 Astra 人工智慧模型。",
+          "why_it_matters": "高階模型的頻繁迭代不僅展現了生成式AI的技術推進速度，也反映出頂尖AI企業在資本支出壓力下的獲利迫切性。",
           "region_tag": "美國",
-          "source_name": "Google",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1gycjdPWU5SLVdDcFpweHgxV3BwYldZTTZtdENtRGM1Y3MtOF9RY3otcTN2SmFPbWhxV1NQWUlEdDlFZTN5MWtHNkxTWkRGQ3lwUGNIdUJUblE1R1ZaY1RmSGVfOXdoRVJSRDZDQkhvamh4UEMwZ1NoeDNZZXRuQQ?oc=5",
+          "source_name": "華爾街日報",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWHpCdHJIRm0yYUFtRDF1OHpnUFg0R2xvU2xtYjQwT25UWWxBN3ptNGR3amp5YkpHdVBoLUIzRUk4aDJ3Y2c2UmN4ZTZueXFkMzBnNU1GdlRfU1p1ZjIwN0RUOHp3emFxcURENUxwMDlMeWpsUnIyTzBKbW1xbkp2WmRuSF9jbWZ4VGxsbTBuTnFTM1lJSzNlOHFHQzhEY1doSnYxUXJsTlZPZw?oc=5",
           "importance": 4
         },
         {
-          "title": "Anthropic發布Claude Conjectures，開創數學與科學猜想推理先河",
-          "summary": "AI獨角獸Anthropic宣布推出「Claude Conjectures」新架構，旨在使前沿語言模型在複雜科學、高等數學和生物靶點分析中進行高可靠性的前瞻推論與自動假設生成。",
-          "why_it_matters": "強化生成式AI在基礎科學研發與生醫領域的深度探索力，推升前沿模型科研商業價值。",
+          "title": "Anthropic 發表最新語音功能與生物學研究突破",
+          "summary": "在競爭對手推出新功能數日後，Anthropic 迅速發表全新的AI語音互動功能，並公開由人工智慧模型所產出的大量生物學假說與標的。",
+          "why_it_matters": "Anthropic 不僅在對話介面上追趕同業，更積極將AI應用於科學研究與生物醫療領域，尋求高附加價值的技術突破。",
           "region_tag": "美國",
-          "source_name": "Anthropic",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBDQUtFWjJRTmh1ZGNLdDNvRVN3Rnc5dHhsTENUZUV4dFBOYWJkbTlTbGZmdVo1RWxfT3RqbnhMR0d1ZEd0LXIzYXdRcEdJQQ?oc=5",
+          "source_name": "CNBC",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZHlkbkRjU0lrVDVCNE5MZGE4UklkWUxrWVEwbHNZQkhQNEJNSk9KeWRyS2xnUlR4d25xRy1iMHpZdlM1UkxJMXluaTBXb25RNmhyVkRpT19LY1ZibkoxN2wwZWpGcEozLWxEZXlSMGNESFAzLW1Xc0tLS053WGR6SHh30gGHAUFVX3lxTE5SMWliT1pGQTJDOEJNdDJ1X0Y5TTJDYzV6TmRfV1VSOV81OTFPQklrcWYzRWFxRXVoc0hTdWczQmRiZHlqc1d3ekRQbmZmMTVpR2NFRmVNcVpBTWpEM1k1OE5ma01DRHdXYjl6cDd4Q1FXRGNjSUJOaVNYWWxTRGFRNGtPR0ZiUQ?oc=5",
           "importance": 4
         },
         {
-          "title": "Mistral AI開源釋出Mistral 5 Flash與Nano雙模型，主打超低延遲極致推論",
-          "summary": "歐洲AI領頭羊Mistral AI推出最新Mistral 5 Flash及Nano模型，聚焦在極限輕量化架構下提供極低延遲與高性價比推論能力，迅速在開源與開發者社群引發廣泛關注與部署熱潮。",
-          "why_it_matters": "輕量端側模型加速邊緣AI普及，對高通、聯發科及台灣伺服器供應鏈形成多元架構需求。",
-          "region_tag": "歐盟",
-          "source_name": "Hacker News",
-          "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
-          "importance": 3
+          "title": "Google DeepMind 推出 Gemini Live 新一代自然對話",
+          "summary": "Google DeepMind 發表全新的 Gemini Live 1 與 Gemini Live Duplex 1，大幅推升人工智慧在自然語音對話與即時互動上的前沿技術表現。",
+          "why_it_matters": "語音助理的擬真度與即時反應能力升級，將加速AI助理在日常消費電子與企業服務場景的全面普及。",
+          "region_tag": "美國",
+          "source_name": "Google DeepMind",
+          "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+          "importance": 4
         }
       ]
     },
@@ -98,21 +98,21 @@
       "category_id": "tech_ai",
       "items": [
         {
-          "title": "美議員要求輝達董事會公開作證，徹查AI高階晶片非法轉運漏洞",
-          "summary": "美國國會跨黨派議員對輝達AI晶片大量流入中國深感不滿，正式要求輝達董事會成員明年初前往國會公開聽證作證，說明銷售供應鏈追蹤機制與內部出口管制措施。",
-          "why_it_matters": "美方監管焦點轉向晶片巨頭董事會與供應鏈審查，將加劇半導體產業的出口合規成本。",
+          "title": "Meta 大型資料中心擴建計畫面臨地方電力與法規考驗",
+          "summary": "為了滿足Meta在美國路州龐大的AI資料中心算力需求，當地公用事業計畫興建多座天然氣發電廠，卻引發居民對電費飆漲的強烈反彈。",
+          "why_it_matters": "AI資料中心帶來的龐大耗電與基礎設施壓力，正使美國地方社區與科技巨頭的擴建計畫面臨嚴峻的法規與民意考驗。",
           "region_tag": "美國",
-          "source_name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+          "source_name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
           "importance": 4
         },
         {
-          "title": "Meta 5GW超級資料中心獲准興建7座燃氣電廠，凸顯算力能源荒",
-          "summary": "能源巨頭Entergy獲路易斯安那州監管機構批准，為Meta高達5GW的Hyperion資料中心園區興建7座天然氣發電廠，顯示超大規模雲端服務商為因應AI耗電轉向自備獨立電力方案。",
-          "why_it_matters": "AI運算激增倒逼公用事業與燃氣發電擴張，電力供應已成算力基建最關鍵的瓶頸與投資焦點。",
+          "title": "美國商務部長出席國會聽證會為晶片出口政策辯護",
+          "summary": "美國商務部長霍華德·盧特尼克出席參議院委員會聽證會，針對高階輝達晶片流向中國的爭議接受跨黨派議員嚴厲質詢。",
+          "why_it_matters": "美中科技戰與半導體出口管制的漏洞持續成為華府政治焦點，相關監管政策的緊縮將直接牽動全球晶片供應鏈。",
           "region_tag": "美國",
-          "source_name": "Data Center Dynamics",
-          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQdEhqaXc0MXFHSGlsaHZVei1WZlh5Q3l6WmU5SjZlS3RMNWUxSjduMHpUSGo3WUJxSDZoZXYzNmNHWThmSG4wS2p1RjVJOG5fR0pueUpFZ2RHdFk3cDg0QVFNak00NjMxOUQzZmUyLWhIaWd0VHQzZTV2U0N4dFZrblJ0QkdNRXJhUDFYdjFUU1pPa0N5WHEwYTU3OFZISzRmZS14SC10aXRwVXZxLWc3ZEpJWF9Lc2hrUVdQZEMxYW1QVXJlYmJyMFRjeFg3ZmVacTduWTQ1T3UzRm9kS2hGRU5DaGFsVE5tcVVBY0ZkbHRsXzdrOHFyUHlYSmJYLXFEekI0?oc=5",
+          "source_name": "The Verge",
+          "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
           "importance": 4
         }
       ]
@@ -121,31 +121,31 @@
       "category_id": "markets_finance",
       "items": [
         {
-          "title": "歐洲央行逆勢升息1碼至2.75%，上調通膨預測力抗物價反彈",
-          "summary": "歐洲央行（ECB）宣布上調關鍵基準利率25個基點至2.75%，主因內部服務通膨頑固並調升未來通膨預期，與市場原先期待的寬鬆貨幣政策基調大相逕庭。",
-          "why_it_matters": "歐元區緊縮政策將壓抑歐洲經濟復甦力道，對全球債市殖利率與跨國外匯流向帶來震盪。",
-          "region_tag": "歐盟",
-          "source_name": "Financial Times",
-          "url": "https://www.ft.com/content/123215b3-f2d6-4384-893d-9215f625a83a?syn-25a6b1a6=1",
+          "title": "日本核心通膨率攀升至一年來最高點引發央行升息預期",
+          "summary": "日本最新公布的整體通膨率升至百分之二點五，核心通膨指標也維持穩健，使金融市場高度預期日本央行將進一步調整貨幣政策。",
+          "why_it_matters": "日本結束長期負利率後的政策動向備受全球關注，通膨升溫正促使日銀加快貨幣正常化腳步，影響日圓匯率與亞洲資金流向。",
+          "region_tag": "日本",
+          "source_name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
           "importance": 4
         },
         {
-          "title": "伊朗加劇波斯灣油輪襲擊，國際油價單日強彈3%重燃通膨陰霾",
-          "summary": "波斯灣與荷姆茲海峽24小時內至少有5艘油輪遭到無人機與飛彈攻擊，伊朗加強控制航道意圖明顯，帶動國際原油期貨價格急劇攀升3%，航運保費大幅跳漲。",
-          "why_it_matters": "能源通道安全直接牽動全球通膨與各國央行利率路徑，台灣高度依賴原油進口亦需嚴防成本轉嫁。",
-          "region_tag": "中東",
+          "title": "美光財報亮眼但財測引發市場擔憂導致盤後重挫",
+          "summary": "記憶體大廠美光公布強勁的季度財報，營收呈現倍數成長，但由於對未來展望僅微幅優於預期，未能滿足投資人高度期待，導致股價在盤後交易下跌逾百分之六。",
+          "why_it_matters": "身為AI記憶體指標企業，美光的股價反應顯示市場對半導體景氣的驚喜程度正在遞減，牽動整體科技股投資情緒。",
+          "region_tag": "美國",
           "source_name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
+          "url": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html",
           "importance": 4
         },
         {
-          "title": "美國國會通過連網汽車安全法案，全面禁止進口中國車輛至2042年",
-          "summary": "美國參眾兩院跨黨派通過《2026連網汽車安全法案》，明令禁止具備連網與自動駕駛軟硬體的中國製車輛在美銷售長達15年，法案已送交白宮簽署。",
-          "why_it_matters": "美中科技與貿易壁壘從晶片擴散至車載智慧系統，迫使全球車廠與台灣車用電子供應鏈全面脫鉤。",
-          "region_tag": "美中",
+          "title": "美國FDA正式批准諾和諾德次世代減肥新藥",
+          "summary": "丹麥製藥大廠諾和諾德研發的次世代減肥注射藥物獲得美國食品藥物管理局（FDA）批准，為市場提供結合GLP-1與澱粉素的新選擇。",
+          "why_it_matters": "減肥藥市場競爭持續白熱化，新藥物的獲批將進一步推升生技醫療類股的成長動能，並改寫全球製藥產業的營收格局。",
+          "region_tag": "美國",
           "source_name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
-          "importance": 3
+          "url": "https://www.cnbc.com/2026/12/17/fda-approves-novos-next-generation-obesity-injection-glemway.html",
+          "importance": 4
         }
       ]
     },
@@ -153,22 +153,22 @@
       "category_id": "taiwan_global",
       "items": [
         {
-          "title": "台積電正式宣布投資226億美元在德州建先進晶圓廠，擴張美製造佈局",
-          "summary": "台積電正式公告將在美國德克薩斯州興建並營運先進半導體晶圓廠，投資規模達226億美元且已啟動整地，這是台積電繼亞利桑那州後在美投資的另一大重量級基建。",
-          "why_it_matters": "確立台積電在美多點分散布局，深化與美系AI巨頭直接合作，但亦引發台灣產能外移的持續討論。",
-          "region_tag": "台灣",
-          "source_name": "TSMC",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE81dGMzcHkwTnZHX2w0SzlOUV9vRVprMHpINlJiRGNlQkthZDlKZFVsYjZUdHRXZDJUbkhqdWZDczY0OVFvR0JMNXFISjRPZw?oc=5",
-          "importance": 5
+          "title": "美國務院駁斥北京對川普涉台言論的扭曲詮釋",
+          "summary": "針對日前川習會後的涉台言論，美國國務院公開發表聲明，正式駁斥北京官方說法並強調其內容「不準確」。",
+          "why_it_matters": "外媒高度關注美中高層互動中的台灣定位，美國官方的即時澄清有助於釐清其對台政策的一貫性與戰略清晰度。",
+          "region_tag": "美中",
+          "source_name": "南華早報",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYlViVGx5ZWlXcXlrbEFTSWdqQnBOeDRQZGRfMkZqVDBrZ0VpLXFTeEtWX1BzWWxZaUFNWWdqREFZR2JCajdEbV9najd0anZsUVZJanM2MlFXUWdqdjhRRzAyYjVuM1BrOHpHLWpnNEUwbWhVQUtCU2ZFUUN4RzBGbGpxd0kzNXJNLXFrTDFKZ1BsbXo5dGYwUUFuZ2gyNWM3U3EwN2k1SUlGSGpDMzlZNndkb3NZdGEwQVpacTVBSlA3TXpMLVF0b0U4Sm95WU3SAc8BQVVfeXFMTzVUNnVPRGNHLUxaZ1YtNzRsY2xRNFFwUWU3SVU1WDNjNDJBeHhZUy1JTlIyVEU2MGFUamZaYTRMcnliMVEzSnVVWDJCQzdiNmEtcVdHUFVGcFdNUEZzTHo2U0RHZTdtaGkyWFQ1VXFvb3N2QlVCM2daR3EyNHlaZ3VfSHY2SXFaeVJ5TmlUNlZzSUxjVElEeEUxc0xVMW9pT1U0TURQSU5BTTc5ejA1ZExDUDRpdWd1dzJySWU1NUNjNlM0WHBGMjBmWDhUTjBF?oc=5",
+          "importance": 4
         },
         {
-          "title": "白宮重申對台政策不變，駁斥川普與習近平晚宴改變晶片戰略傳聞",
-          "summary": "針對美中峰會後北京聲稱美方立場軟化的說法，白宮官方發布聲明嚴正澄清，強調美國對台灣與先進半導體出口管制的既定戰略原則毫無改變，堅定維護台海和平穩定。",
-          "why_it_matters": "化解市場對美中私下交易台海利益與晶片管制的疑慮，鞏固台灣作為印太民主與算力核心的戰略定位。",
+          "title": "台積電正式宣布斥資226億美元在德州建廠",
+          "summary": "晶圓代工龍頭台積電正式公告並確認將於美國德州德州農工大學附近投資兩百二十六億美元，興建並營運先進半導體晶圓廠。",
+          "why_it_matters": "此一重大海外投資計畫落實了台灣半導體供應鏈在地緣政治下的全球化佈局，也成為外媒評估台灣半導體產業戰略價值的核心指標。",
           "region_tag": "台灣",
-          "source_name": "The Washington Post",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWjRqeVMzTUg0Wmp0Q01yZklGSXVoSWhFYVAzRV9QazhobnF1aXFxUDFMcUtzMFdhcTZsMnhOZVZ3eHpjbWlvUDBBeUl3SWdoc3ZSSU9SRDJPVG51ZmUzV2x1TEJDWFpmMFY0eWhDNGZSUjlYOUl6UGJUVmdzZ1ZDUG1KRm5FdFIzUm9oamFBeGRwa3BROWljQ2xVNHpzYVBzX0hIUA?oc=5",
-          "importance": 4
+          "source_name": "台積電官方新聞",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE81dGMzcHkwTnZHX2w0SzlOUV9vRVprMHpINlJiRGNlQkthZDlKZFVsYjZUdHRXZDJUbkhqdWZDczY0OVFvR0JMNXFISjRPZw?oc=5",
+          "importance": 5
         }
       ]
     }

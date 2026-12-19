@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none';">
+  <meta name="referrer" content="no-referrer">
+  <title>每日國際早報 · 2026-12-19</title>
+  <style>
+    :root {
+      --bg: #0b1120;
+      --surface: #111827;
+      --surface-2: #1e293b;
+      --border: #263248;
+      --text: #f1f5f9;
+      --text-muted: #94a3b8;
+      --accent: #38bdf8;
+      --impact-bg: rgba(56, 189, 248, 0.08);
+      --shadow: 0 8px 24px rgba(0, 0, 0, 0.28);
+    }
+    :root.light {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --surface-2: #f1f5f9;
+      --border: #e2e8f0;
+      --text: #0f172a;
+      --text-muted: #475569;
+      --accent: #0284c7;
+      --impact-bg: #f0f9ff;
+      --shadow: 0 6px 20px rgba(15, 23, 42, 0.06);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      min-height: 100vh;
+    }
+    .container { max-width: 1080px; margin: 0 auto; padding: 24px 18px 64px; }
+    header.masthead {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+      gap: 12px; padding-bottom: 18px; border-bottom: 1px solid var(--border); margin-bottom: 24px;
+    }
+    .brand { text-decoration: none; color: inherit; }
+    .brand-eyebrow { font-size: 11px; letter-spacing: 0.14em; color: var(--accent); font-weight: 700; text-transform: uppercase; }
+    .brand h1 { font-size: 1.75rem; font-weight: 800; margin-top: 2px; }
+    .header-actions { display: flex; align-items: center; gap: 10px; }
+    .date-pill {
+      background: var(--surface-2); border: 1px solid var(--border); color: var(--text);
+      padding: 6px 14px; border-radius: 999px; font-size: 0.9rem; font-weight: 600;
+    }
+    .theme-btn {
+      background: var(--surface); border: 1px solid var(--border); color: var(--text);
+      padding: 6px 12px; border-radius: 999px; cursor: pointer; font-size: 0.85rem;
+    }
+    .hero {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
+      padding: 22px 24px; margin-bottom: 24px; box-shadow: var(--shadow);
+    }
+    .hero-label { font-size: 0.78rem; color: var(--accent); font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+    .hero-summary { font-size: 1.15rem; font-weight: 700; margin: 8px 0 16px; }
+    .highlights { list-style: none; display: grid; gap: 10px; }
+    .highlights li {
+      display: flex; gap: 10px; align-items: baseline; background: var(--surface-2);
+      padding: 10px 14px; border-radius: 10px; font-size: 0.95rem;
+    }
+    .hl-num { color: var(--accent); font-weight: 800; font-size: 0.82rem; flex-shrink: 0; }
+    .filter-bar {
+      display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 26px;
+    }
+    .filter-btn {
+      background: var(--surface); color: var(--text-muted); border: 1px solid var(--border);
+      padding: 7px 14px; border-radius: 999px; cursor: pointer; font-size: 0.86rem; font-weight: 600;
+      transition: all 0.15s ease;
+    }
+    .filter-btn.active, .filter-btn:hover {
+      background: var(--accent); color: #ffffff; border-color: var(--accent);
+    }
+    .category-section { margin-bottom: 34px; }
+    .category-section.hidden { display: none; }
+    .section-header {
+      border-left: 4px solid var(--accent); padding-left: 14px; margin-bottom: 16px;
+    }
+    .section-header h2 { font-size: 1.25rem; font-weight: 800; }
+    .section-desc { font-size: 0.85rem; color: var(--text-muted); margin-top: 2px; }
+    .cards-grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px;
+    }
+    .news-card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 14px;
+      padding: 18px; display: flex; flex-direction: column; gap: 10px; box-shadow: var(--shadow);
+    }
+    .card-meta { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; font-size: 0.78rem; }
+    .region-badge {
+      background: var(--surface-2); color: var(--accent); padding: 2px 9px;
+      border-radius: 999px; font-weight: 700;
+    }
+    .source-name { color: var(--text-muted); font-weight: 600; }
+    .importance { margin-left: auto; color: #f59e0b; font-size: 0.72rem; letter-spacing: 1px; }
+    .news-card h3 { font-size: 1.04rem; line-height: 1.45; }
+    .news-card h3 a { color: var(--text); text-decoration: none; }
+    .news-card h3 a:hover { color: var(--accent); text-decoration: underline; }
+    .summary { font-size: 0.92rem; color: var(--text-muted); }
+    .impact-box {
+      background: var(--impact-bg); border-radius: 10px; padding: 10px 12px; font-size: 0.85rem;
+    }
+    .impact-label { display: block; font-weight: 700; color: var(--accent); margin-bottom: 3px; font-size: 0.78rem; }
+    .card-footer { margin-top: auto; padding-top: 6px; }
+    .source-link { color: var(--accent); font-size: 0.85rem; font-weight: 700; text-decoration: none; }
+    .source-link:hover { text-decoration: underline; }
+    .empty-note, .muted { color: var(--text-muted); font-size: 0.9rem; }
+    .archive-panel {
+      margin-top: 42px; padding-top: 22px; border-top: 1px solid var(--border);
+    }
+    .archive-panel h2 { font-size: 1.05rem; margin-bottom: 12px; }
+    .archive-list { display: flex; flex-wrap: wrap; gap: 8px; }
+    .archive-chip {
+      text-decoration: none; color: var(--text-muted); background: var(--surface);
+      border: 1px solid var(--border); padding: 5px 12px; border-radius: 8px; font-size: 0.84rem;
+    }
+    .archive-chip.active, .archive-chip:hover {
+      border-color: var(--accent); color: var(--accent); font-weight: 700;
+    }
+    footer.site-footer {
+      margin-top: 36px; text-align: center; font-size: 0.8rem; color: var(--text-muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="masthead">
+      <a class="brand" href="../index.html">
+        <div class="brand-eyebrow">Daily Global Brief</div>
+        <h1>🌐 每日國際早報</h1>
+      </a>
+      <div class="header-actions">
+        <span class="date-pill">📅 2026-12-19</span>
+        <button class="theme-btn" id="themeToggle" type="button">☀️ 切換模式</button>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="hero-label">Executive Summary · 今日全球總覽</div>
+      <p class="hero-summary">今日全球聚焦日本北海道規模7.1強震與美中高層涉台言論外交風波，同時 Anthropic 估值突破兩兆美元寫下人工智慧產業新里程碑。</p>
+      <ul class="highlights"><li><span class="hl-num">01</span><span>日本北海道東部外海發生規模7.1強震並發布海嘯警報，引發當地高度戒備。</span></li><li><span class="hl-num">02</span><span>美國國務院公開駁斥北京扭曲川普涉台言論，強調美方對台政策堅定不變。</span></li><li><span class="hl-num">03</span><span>人工智慧新創 Anthropic 市值飆升並正式突破兩兆美元，華爾街持續看好AI高速發展。</span></li></ul>
+    </section>
+
+    <nav class="filter-bar" aria-label="板塊篩選">
+      <button class="filter-btn active" data-filter="all">全部板塊</button><button class="filter-btn" data-filter="disasters">🌋 重大災害 (2)</button><button class="filter-btn" data-filter="geopolitics">🌍 地緣政治 (3)</button><button class="filter-btn" data-filter="ai_models">🧠 AI 模型 (3)</button><button class="filter-btn" data-filter="tech_ai">💻 科技半導體 (2)</button><button class="filter-btn" data-filter="markets_finance">📈 美股財經 (3)</button><button class="filter-btn" data-filter="taiwan_global">🇹🇼 外媒看台灣 (2)</button>
+    </nav>
+
+    <main>
+      
+    <section class="category-section" data-category="disasters">
+      <div class="section-header" style="border-left-color: #C92A2A;">
+        <h2>🌋 全球重大災害與極端氣候</h2>
+        <p class="section-desc">重大地震、海嘯、火山、極端天災、大停電或關鍵航運/能源基礎設施事故。</p>
+      </div>
+      <div class="cards-grid">
+        
+      <article class="news-card" data-category="disasters">
+        <div class="card-meta">
+          <span class="region-badge">日本</span>
+          <span class="source-name">USGS</span>
+          <span class="importance" title="重要度 5/5">●●●●●</span>
+        </div>
+        <h3><a href="https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727" target="_blank" rel="noopener noreferrer">日本北海道東部外海發生規模7.1強震 官方發布海嘯警報</a></h3>
+        <p class="summary">日本北海道東部外海於當地時間發生規模7.1強震，震源深度約79.7公里，日本氣象廳與美國地質調查局隨即發布海嘯警報，沿海地區民眾緊急疏散。</p>
+        <div class="impact-box">
+          <span class="impact-label">💡 影響與脈絡</span>
+          <p>日本東北及北海道地區為重要工業與能源設施據點，強震可能對區域供應鏈與核安防備構成短期壓力與測試。</p>
+        </div>
+        <div class="card-footer"><a class="source-link" href="https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727" target="_blank" rel="noopener noreferrer">閱讀原文 ↗</a></div>
+      </article>
+      <article class="news-card" data-category="disasters">
+        <div class="card-meta">
+          <span class="region-badge">俄羅斯</span>
+          <span class="source-name">AccuWeather</span>
+          <span class="importance" title="重要度 4/5">●●●●○</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMi1wFBVV95cUxQR0tiQkMwbWZ0Q3JJS3UtN2lsWktPRTVlWlIzQlRodzFVSk03dHczZVhtQjhmM1ZVZWl3bmNwNmt5VGNKNF9JY2owVks0aVRYVnByZkZLZVlxQUZNLXUtbWMzcWxLOEZwTnVlX2E2ODB4N19LQjNodjFnVUVJS3dFTGJucEFCaGhOV2tNSXc0R3BaWTBnVnU5MmlvMEhrY1E3WVdXZEhMS2VEZWdKQTBRTHVUNUJ2d1lfem9xRTk2a2ZRWDI5UjNPVlVONzF6dS1BaFBRWWF1Yw?oc=5" target="_blank" rel="noopener noreferrer">俄羅斯千島群島附近規模7.1強震 顯著搖晃波及日本北方</a></h3>
+        <p class="summary">俄羅斯千島群島附近海域發生規模7.1強震，強烈搖晃波及日本多個地區，所幸目前未傳出重大災情或基礎設施毀損報告。</p>
+        <div class="impact-box">
+          <span class="impact-label">💡 影響與脈絡</span>
+          <p>頻繁的環太平洋火山帶地震提醒亞太地區各國必須持續強化防災韌性，並留意海纜與海底通訊可能受到的干擾。</p>
+        </div>
+        <div class="card-footer"><a class="source-link" href="https://news.google.com/rss/articles/CBMi1wFBVV95cUxQR0tiQkMwbWZ0Q3JJS3UtN2lsWktPRTVlWlIzQlRodzFVSk03dHczZVhtQjhmM1ZVZWl3bmNwNmt5VGNKNF9JY2owVks0aVRYVnByZkZLZVlxQUZNLXUtbWMzcWxLOEZwTnVlX2E2ODB4N19LQjNodjFnVUVJS3dFTGJucEFCaGhOV2tNSXc0R3BaWTBnVnU5MmlvMEhrY1E3WVdXZEhMS2VEZWdKQTBRTHVUNUJ2d1lfem9xRTk2a2ZRWDI5UjNPVlVONzF6dS1BaFBRWWF1Yw?oc=5" target="_blank" rel="noopener noreferrer">閱讀原文 ↗</a></div>
+      </article>
+      </div>
+    </section>
+    <section class="category-section" data-category="geopolitics">
+      <div class="section-header" style="border-left-color: #1D4ED8;">
+        <h2>🌍 地緣政治與國際安全</h2>
+        <p class="section-desc">美中角力、俄烏與中東局勢、關稅與貿易制裁、大國選舉、關鍵外交與軍事動態。</p>
+      </div>
+      <div class="cards-grid">
+        
+      <article class="news-card" data-category="geopolitics">
+        <div class="card-meta">
+          <span class="region-badge">日本</span>
+          <span class="source-name">The Japan Times</span>
+          <span class="importance" title="重要度 5/5">●●●●●</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxPV3FrYV9ScnJoOFk5ZGVRTHpIajU4bWJBM3QxS05EMUNnN01qZDZSWXJOQjhqbll0dmM0c2RGbGt4dFFSUlJUaEdlUzhsa2FicUFuSWd5b2d3a0xPYzZod241MzlvM0ZGX0FMUWZVVGx2eDZKenY5VFUyU3BGOGtBbmdKNmM4QVZQUWZBeEJSX0tNU0x6Y29OenN1ZGhJWDVjQl9Bcw?oc=5" target="_blank" rel="noopener noreferrer">日本內閣批准大規模安保政策調整 國防預算創歷史新高</a></h3>
+        <p class="summary">面對區域安全情勢升溫，日本政府正式批准全面重組安全政策，防禦支出大幅增加並推動軍事現代化，展現強烈防衛決心。</p>
+        <div class="impact-box">
+          <span class="impact-label">💡 影響與脈絡</span>
+          <p>日本大幅擴充軍費與調整安保戰略將徹底改變東亞地緣政治格局，並對印太地區的軍事嚇阻與防衛產業帶來深遠影響。</p>
+        </div>
+        <div class="card-footer"><a class="source-link" href="https://news.google.com/rss/articles/CBMipAFBVV95cUxPV3FrYV9ScnJoOFk5ZGVRTHpIajU4bWJBM3QxS05EMUNnN01qZDZSWXJOQjhqbll0dmM0c2RGbGt4dFFSUlJUaEdlUzhsa2FicUFuSWd5b2d3a0xPYzZod241MzlvM0ZGX0FMUWZVVGx2eDZKenY5VFUyU3BGOGtBbmdKNmM4QVZQUWZBeEJSX0tNU0x6Y29OenN1ZGhJWDVjQl9Bcw?oc=5" target="_blank" rel="noopener noreferrer">閱讀原文 ↗</a></div>
+      </article>
+      <article class="news-card" data-category="geopolitics">
+        <div class="card-meta">
+          <span class="region-badge">烏克蘭</span>
+          <span class="source-name">BBC</span>
+          <span class="importance" title="重要度 4/5">●●●●○</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ01VZ19laFFKNFhmM0p3VmljYU5DVnBwYm9McHhybC1OWkhtWHZ5RVNxQjk2M0lhUGlXOUZadkl2X1NqZnQ3UkR0WGZzQjQydG1rREh3UmRZNkFtMWtjdlFLaWtuakpzOWRTZjNkT1B5TTZMM3V5cklIR3NiZTUyWXJ5TGNNZGNGcHFWdHFhREcwcnNYWjAyOWYtZmI?oc=5" target="_blank" rel="noopener noreferrer">烏克蘭無人機精準襲擊克里米亞大橋 交通一度全面中斷</a></h3>
+        <p class="summary">烏克蘭軍方再次對連接俄羅斯本土與克里米亞半島的戰略大橋發動無人機襲擊，導致鐵路與公路交通被迫暫時停擺，打擊莫斯科當局士氣。</p>
+        <div class="impact-box">
+          <span class="impact-label">💡 影響與脈絡</span>
+          <p>克里米亞大橋為俄軍南部戰線的重要補給命脈，遭受攻擊不僅削弱其後勤運輸能力，也凸顯戰事持續升級的風險。</p>
+        </div>
+        <div class="card-footer"><a class="source-link" href="https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ01VZ19laFFKNFhmM0p3VmljYU5DVnBwYm9McHhybC1OWkhtWHZ5RVNxQjk2M0lhUGlXOUZadkl2X1NqZnQ3UkR0WGZzQjQydG1rREh3UmRZNkFtMWtjdlFLaWtuakpzOWRTZjNkT1B5TTZMM3V5cklIR3NiZTUyWXJ5TGNNZGNGcHFWdHFhREcwcnNYWjAyOWYtZmI?oc=5" target="_blank" rel="noopener noreferrer">閱讀原文 ↗</a></div>
+      </article>
+      <article class="news-card" data-category="geopolitics">
+        <div class="card-meta">
+          <span class="region-badge">德國</span>
+          <span class="source-name">Reuters</span>
+          <span class="importance" title="重要度 4/5">●●●●○</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxPd0tkWDgwcWFjV29qMDIyclZCM0RhQWt4MEZuV2lRZGxrOUp5YmlwYndPVWswaV9lUGl3Njc2U3NCTUZENTVvdXdad1FkQzYtZ1BITWhuLUZHd01FOWx6VFZTQ1BxYjkxSVlQazA4VERORExLNE01T0t6M0NhSnVCcUtVQ0I4a1BVYW5KS2tZSFNRWElreGhKRnoyeU1tV21RTjlhWDRR?oc=5" target="_blank" rel="noopener noreferrer">八國代表齊聚柏林召開會議 嚴正呼籲終結紅海商業航運攻擊</a></h3>
+        <p class="summary">來自多個國家的代表在德國柏林舉行安全會談，針對中東及紅海周邊商船頻遭襲擊發表聯合聲明，要求立即確保海上自由航行與安全。</p>
+        <div class="impact-box">
+          <span class="impact-label">💡 影響與脈絡</span>
+          <p>航運安全直接牽動全球供應鏈與能源運輸成本，國際社會聯手施壓有助於穩定亞歐海運航線的運作。</p>
+        </div>
+        <div class="card-footer"><a class="source-link" href="https://news.google.com/rss/articles/CBMipgFBVV95cUxPd0tkWDgwcWFjV29qMDIyclZCM0RhQWt4MEZuV2lRZGxrOUp5YmlwYndPVWswaV9lUGl3Njc2U3NCTUZENTVvdXdad1FkQzYtZ1BITWhuLUZHd01FOWx6VFZTQ1BxYjkxSVlQazA4VERORExLNE01T0t6M0NhSnVCcUtVQ0I4a1BVYW5KS2tZSFNRWElreGhKRnoyeU1tV21RTjlhWDRR?oc=5" target="_blank" rel="noopener noreferrer">閱讀原文 ↗</a></div>
+      </article>
+      </div>
+    </section>
+    <section class="category-section" data-category="ai_models">
+      <div class="section-header" style="border-left-color: #BE185D;">
+        <h2>🧠 各大 AI 模型最新動態</h2>
+        <p class="section-desc">專注 OpenAI (GPT/ChatGPT)、Google DeepMind (Gemini)、Anthropic (Claude)、Meta (Llama)、xAI (Grok)、DeepSeek、Qwen、Mistral 等各家新模型發布、版本更新、API/定價、開源權重與基準評測。</p>
+      </div>
+      <div class="cards-grid">
+        
+      <article class="news-card" data-category="ai_models">
+        <div class="card-meta">
+          <span class="region-badge">美國</span>
+          <span class="source-name">Mashable</span>
+          <span class="importance" title="重要度 5/5">●●●●●</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE53N0JNNHROeUJLZzRCSEstUGNDa0xGVVZpQUhfejZtOFd0NXZfQTZjYjBQTWNlSVhabGtacERsWkdPQzJvMHhHNUVnczk2ZHlCZGhVUGdSLUdpblZGWXBZVFdOT1hrQQ?oc=5" target="_blank" rel="noopener noreferrer">OpenAI 正式推出全新旗艦模型 GPT-6.3 Astra 加速發展</a></h3>
+        <p class="summary">人工智慧巨頭 OpenAI 發表最新一代模型 GPT-6.3 Astra，在推理能力、多模態互動與營運效率上皆有顯著突破，全面推動智慧代理時代。</p>
+        <div class="impact-box">
+          <span class="impact-label">💡 影響與脈絡</span>
+          <p>新一代模型的推出將進一步拉開全球頂尖 AI 企業的技術差距，並加速企業端與消費端應用的全面普及。</p>
+        </div>
+        <div class="card-footer"><a class="source-link" href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE53N0JNNHROeUJLZzRCSEstUGNDa0xGVVZpQUhfejZtOFd0NXZfQTZjYjBQTWNlSVhabGtacERsWkdPQzJvMHhHNUVnczk2ZHlCZGhVUGdSLUdpblZGWXBZVFdOT1hrQQ?oc=5" target="_blank" rel="noopener noreferrer">閱讀原文 ↗</a></div>
+      </article>
+      <article class="news-card" data-category="ai_models">
+        <div class="card-meta">
+          <span class="region-badge">美國</span>
+          <span class="source-name">Ars Technica</span>
+          <span class="importance" title="重要度 4/5">●●●●○</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcGYtbFBVQmtETDZ4MjBZNGJFQjhBUXRwNE5fbGtidnRJRlVYSDFxYXI2d0l3OWhNeEVYYm5PT2MxSzlhUTBtdnVIX1BDVjlHZzdKYW5VZl9EWkt1bzBqWG1aVlRGSmJkOGl0SkZMV0tVNlNXNUJhZ1dKRlNXejBNYXo1NEtXd29RTDA1eU9ZWlFiVHBOUUJTSDRfaU83dVlZZDBDcUFxLTZFdjBDajEwOEJsUWZ0MjZS?oc=5" target="_blank" rel="noopener noreferrer">Google 發表新一代 AI 核心模型 Gemini Helium 取代前代版本</a></h3>
+        <p class="summary">Google 宣布推出全新的 Gemini Helium 模型，接替上個月發布的舊版本，帶來更強大的運算能力與更低的API調用成本。</p>
+        <div class="impact-box">
+          <span class="impact-label">💡 影響與脈絡</span>
+          <p>模型迭代速度加快顯示科技巨頭在算力與演進效率上的激烈競爭，有助於降低開發者導入人工智慧的成本。</p>
+        </div>
+        <div class="card-footer"><a class="source-link" href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcGYtbFBVQmtETDZ4MjBZNGJFQjhBUXRwNE5fbGtidnRJRlVYSDFxYXI2d0l3OWhNeEVYYm5PT2MxSzlhUTBtdnVIX1BDVjlHZzdKYW5VZl9EWkt1bzBqWG1aVlRGSmJkOGl0SkZMV0tVNlNXNUJhZ1dKRlNXejBNYXo1NEtXd29RTDA1eU9ZWlFiVHBOUUJTSDRfaU83dVlZZDBDcUFxLTZFdjBDajEwOEJsUWZ0MjZS?oc=5" target="_blank" rel="noopener noreferrer">閱讀原文 ↗</a></div>
+      </article>
+      <article class="news-card" data-category="ai_models">
+        <div class="card-meta">
+          <span class="region-badge">美國</span>
+          <span class="source-name">OpenAI</span>
+          <span class="importance" title="重要度 4/5">●●●●○</span>
+        </div>
+        <h3><a href="https://openai.com/index/introducing-gpt-live-1-2" target="_blank" rel="noopener noreferrer">OpenAI 發表 GPT-Live-1.2 支援即時全雙工視訊互動功能</a></h3>
+        <p class="summary">OpenAI 推出 GPT-Live-1.2，正式在 ChatGPT 與 API 中引入全雙工視訊支援，讓模型能夠一邊聽取語音一邊即時「看到」使用者分享的畫面。</p>
+        <div class="impact-box">
+          <span class="impact-label">💡 影響與脈絡</span>
+          <p>即時多模態互動能力的成熟，將使人工智慧助理更貼近人類直覺交流，大幅拓展教育、醫療與客服等應用場景。</p>
+        </div>
+        <div class="card-footer"><a class="source-link" href="https://openai.com/index/introducing-gpt-live-1-2" target="_blank" rel="noopener noreferrer">閱讀原文 ↗</a></div>
+      </article>
+      </div>
+    </section>
+    <section class="category-section" data-category="tech_ai">
+      <div class="section-header" style="border-left-color: #6D28D9;">
+        <h2>💻 科技、半導體與算力基建</h2>
+        <p class="section-desc">NVIDIA/TSMC/晶片與半導體供應鏈、資料中心與電力基建、大型科技公司戰略、軟硬體產品與科技監管（模型發布已歸類至 ai_models，請避免重複）。</p>
+      </div>
+      <div class="cards-grid">
+        
+      <article class="news-card" data-category="tech_ai">
+        <div class="card-meta">
+          <span class="region-badge">美國</span>
+          <span class="source-name">The Verge</span>
+          <span class="importance" title="重要度 4/5">●●●●○</span>
+        </div>
+        <h3><a href="https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust" target="_blank" rel="noopener noreferrer">美國司法部與 FTC 宣告將對科技巨頭「逆向併購」加強反壟斷審查</a></h3>
+        <p class="summary">美國聯邦貿易委員會與司法部發布新政策聲明，針對科技巨頭透過收購新創公司同時獲取人才與技術的「逆向收購」行為啟動嚴格審查。</p>
+        <div class="impact-box">
+          <span class="impact-label">💡 影響與脈絡</span>
+          <p>此舉將直接衝擊大型科技公司透過併購來鞏固人工智慧市場主導地位的策略，重塑矽谷的投資與併購生態。</p>
+        </div>
+        <div class="card-footer"><a class="source-link" href="https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust" target="_blank" rel="noopener noreferrer">閱讀原文 ↗</a></div>
+      </article>
+      <article class="news-card" data-category="tech_ai">
+        <div class="card-meta">
+          <span class="region-badge">美國</span>
+          <span class="source-name">Ars Technica</span>
+          <span class="importance" title="重要度 4/5">●●●●○</span>
+        </div>
+        <h3><a href="https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/" target="_blank" rel="noopener noreferrer">美國國務院因重大資安威脅緊急將內部多個系統暫時離線調查</a></h3>
+        <p class="summary">美國國務院在偵測到針對微軟系統重大漏洞的積極利用後，果斷將多個關鍵電腦系統暫時關閉，全面展開網路安全調查與防護升級。</p>
+        <div class="impact-box">
+          <span class="impact-label">💡 影響與脈絡</span>
+          <p>政府核心部門遭遇資安危機突顯跨國駭客威脅的嚴峻性，也再次敲響全球關鍵基礎設施與政府機關的資訊安全警鐘。</p>
+        </div>
+        <div class="card-footer"><a class="source-link" href="https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/" target="_blank" rel="noopener noreferrer">閱讀原文 ↗</a></div>
+      </article>
+      </div>
+    </section>
+    <section class="category-section" data-category="markets_finance">
+      <div class="section-header" style="border-left-color: #047857;">
+        <h2>📈 美股與全球總經財經</h2>
+        <p class="section-desc">美股盤勢與重點財報、聯準會利率與通膨數據、日本/歐洲央行政策、匯率、油金與債市變化。</p>
+      </div>
+      <div class="cards-grid">
+        
+      <article class="news-card" data-category="markets_finance">
+        <div class="card-meta">
+          <span class="region-badge">美國</span>
+          <span class="source-name">CNBC</span>
+          <span class="importance" title="重要度 5/5">●●●●●</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE4tWG9oVzVLcnBtT1oyU21QODhCcUZJMHJuek9jQ251ZlBDTDlsbkRRQmVtUGJhV1JRM2dpdW5wRHM2YWlkaU9yb0FzLWNNX3pXeUd2OUwtVmE2d3hXNmk2SmtyY1lTc2hHcXlkaTdqNTAzb2xXVGfSAXtBVV95cUxPbUVteGM0ZWswcXYyWkNmaEVnZENyc2FhT1FaWk85SUZ0QzB6QjhGbjU2SUtFekdGcURVOFoxcWNka0toX2tnZHJaQ2xkRjhCdjhkOWlESWVpUlRWN3ZfOUxlajhXLUJncVdadkFSMlZ2aGVycy1YWms1a1k?oc=5" target="_blank" rel="noopener noreferrer">AI 新創 Anthropic 股價狂飆 市值首次突破兩兆美元大關</a></h3>
+        <p class="summary">人工智慧公司 Anthropic 股價強勢上漲 12%，市值正式突破兩兆美元，成為華爾街少數達到此一超高市值的頂尖企業之一。</p>
+        <div class="impact-box">
+          <span class="impact-label">💡 影響與脈絡</span>
+          <p>這反映出資本市場對生成式人工智慧商業化前景的高度信心，但也同時引發外界對估值過高與發展速度過快的討論。</p>
+        </div>
+        <div class="card-footer"><a class="source-link" href="https://news.google.com/rss/articles/CBMidkFVX3lxTE4tWG9oVzVLcnBtT1oyU21QODhCcUZJMHJuek9jQ251ZlBDTDlsbkRRQmVtUGJhV1JRM2dpdW5wRHM2YWlkaU9yb0FzLWNNX3pXeUd2OUwtVmE2d3hXNmk2SmtyY1lTc2hHcXlkaTdqNTAzb2xXVGfSAXtBVV95cUxPbUVteGM0ZWswcXYyWkNmaEVnZENyc2FhT1FaWk85SUZ0QzB6QjhGbjU2SUtFekdGcURVOFoxcWNka0toX2tnZHJaQ2xkRjhCdjhkOWlESWVpUlRWN3ZfOUxlajhXLUJncVdadkFSMlZ2aGVycy1YWms1a1k?oc=5" target="_blank" rel="noopener noreferrer">閱讀原文 ↗</a></div>
+      </article>
+      <article class="news-card" data-category="markets_finance">
+        <div class="card-meta">
+          <span class="region-badge">美國</span>
+          <span class="source-name">CNBC</span>
+          <span class="importance" title="重要度 4/5">●●●●○</span>
+        </div>
+        <h3><a href="https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html" target="_blank" rel="noopener noreferrer">紐約聯準銀行總裁威廉斯警告 人工智慧驅動通膨恐需更高利率</a></h3>
+        <p class="summary">紐約聯準銀行總裁威廉斯表示，由人工智慧帶動的經濟強勁需求正在推升部分物價，未來可能需要維持較高利率水準以確保通膨受控。</p>
+        <div class="impact-box">
+          <span class="impact-label">💡 影響與脈絡</span>
+          <p>聯準會官員的談話為未來的貨幣政策走向增添變數，也凸顯科技創新對總體經濟與利率環境產生的實質外溢效應。</p>
+        </div>
+        <div class="card-footer"><a class="source-link" href="https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html" target="_blank" rel="noopener noreferrer">閱讀原文 ↗</a></div>
+      </article>
+      <article class="news-card" data-category="markets_finance">
+        <div class="card-meta">
+          <span class="region-badge">美國</span>
+          <span class="source-name">CNBC</span>
+          <span class="importance" title="重要度 4/5">●●●●○</span>
+        </div>
+        <h3><a href="https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html" target="_blank" rel="noopener noreferrer">美光公布亮眼財報與強勁財測 派發人工智慧基礎設施利多訊號</a></h3>
+        <p class="summary">記憶體大廠美光發布最新財報與優於預期的營收財測，預期在人工智慧硬體強勁需求帶動下，季營收將呈現倍數級成長。</p>
+        <div class="impact-box">
+          <span class="impact-label">💡 影響與脈絡</span>
+          <p>美光的前景展望為半導體產業鏈吃下一顆定心丸，證明全球資料中心與AI算力硬體的資本支出依然強勁。</p>
+        </div>
+        <div class="card-footer"><a class="source-link" href="https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html" target="_blank" rel="noopener noreferrer">閱讀原文 ↗</a></div>
+      </article>
+      </div>
+    </section>
+    <section class="category-section" data-category="taiwan_global">
+      <div class="section-header" style="border-left-color: #0F766E;">
+        <h2>🇹🇼 外媒視角看台灣</h2>
+        <p class="section-desc">國際媒體關注的台灣政經、台積電與科技產業、台海安全與外交動態。</p>
+      </div>
+      <div class="cards-grid">
+        
+      <article class="news-card" data-category="taiwan_global">
+        <div class="card-meta">
+          <span class="region-badge">美中</span>
+          <span class="source-name">The Guardian</span>
+          <span class="importance" title="重要度 5/5">●●●●●</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxOa2c1dl9kUUt6NUlSNlM1ckMySzg5bFlseFdHVW1pLVZTVTYxblVGMDVTTnJienp3cE85d1R4UWViSUtVNGt4NWVMaXZ1SEtzcEtVZ2VIUXJEbjlwMm9MbF93NEJ1OWtiOFhoVGJBYVExRm80N1VNYUhuYURuTENDc1hoQ3I1YUF1Ym1zMXVwMmxfR0JmMGJPMmFncw?oc=5" target="_blank" rel="noopener noreferrer">美國官方公開駁斥北京 澄清川普涉台言論遭扭曲詮釋</a></h3>
+        <p class="summary">針對北京對川普涉台言論的解讀引發台灣社會高度關注與疑慮，美國國務院與資深官員公開澄清並指責中方說法不實，強調美方對台立場不變。</p>
+        <div class="impact-box">
+          <span class="impact-label">💡 影響與脈絡</span>
+          <p>此舉有助於化解外界對美台關係生變的疑慮，並凸顯美國在印太區域嚇阻戰略與對台承諾上的堅定立場。</p>
+        </div>
+        <div class="card-footer"><a class="source-link" href="https://news.google.com/rss/articles/CBMimwFBVV95cUxOa2c1dl9kUUt6NUlSNlM1ckMySzg5bFlseFdHVW1pLVZTVTYxblVGMDVTTnJienp3cE85d1R4UWViSUtVNGt4NWVMaXZ1SEtzcEtVZ2VIUXJEbjlwMm9MbF93NEJ1OWtiOFhoVGJBYVExRm80N1VNYUhuYURuTENDc1hoQ3I1YUF1Ym1zMXVwMmxfR0JmMGJPMmFncw?oc=5" target="_blank" rel="noopener noreferrer">閱讀原文 ↗</a></div>
+      </article>
+      <article class="news-card" data-category="taiwan_global">
+        <div class="card-meta">
+          <span class="region-badge">台灣</span>
+          <span class="source-name">Yahoo Finance</span>
+          <span class="importance" title="重要度 5/5">●●●●●</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMijgFBVV95cUxQQzhHRGc1MHo3YmswMy1DZ29TRWVkY1RqbDVaeXNBWlpqT1dxVUpaX29jRFA3UWFsYy1fTEFXT1ZaMzQwVGpjMDltRjRQYzRlal9QU0FjVjlyZHRUeS1oYzBFWUNnVU8wcUtFeWYzSmtENTU2NnRmbzM2cGRQeGl4RXZDR3I3MkJjakxGeUxn?oc=5" target="_blank" rel="noopener noreferrer">外媒高度關注台積電單月營收年增逾六成 展現強悍晶圓代工實力</a></h3>
+        <p class="summary">國際財經媒體深入剖析台積電近期公布的亮眼營收數據，其高達63.5%的年增率再次證明其在全球先進半導體供應鏈中的無可取代地位。</p>
+        <div class="impact-box">
+          <span class="impact-label">💡 影響與脈絡</span>
+          <p>台積電強勁的營運表現不僅是台灣科技實力的最佳證明，也直接反映全球各大科技巨頭對高效能運算晶片的龐大需求。</p>
+        </div>
+        <div class="card-footer"><a class="source-link" href="https://news.google.com/rss/articles/CBMijgFBVV95cUxQQzhHRGc1MHo3YmswMy1DZ29TRWVkY1RqbDVaeXNBWlpqT1dxVUpaX29jRFA3UWFsYy1fTEFXT1ZaMzQwVGpjMDltRjRQYzRlal9QU0FjVjlyZHRUeS1oYzBFWUNnVU8wcUtFeWYzSmtENTU2NnRmbzM2cGRQeGl4RXZDR3I3MkJjakxGeUxn?oc=5" target="_blank" rel="noopener noreferrer">閱讀原文 ↗</a></div>
+      </article>
+      </div>
+    </section>
+    </main>
+
+    <section class="archive-panel">
+      <h2>📚 歷史日報存檔</h2>
+      <div class="archive-list"><a class="archive-chip active" href="../archive/2026-12-19.html">2026-12-19</a><a class="archive-chip" href="../archive/2026-12-18.html">2026-12-18</a><a class="archive-chip" href="../archive/2026-12-10.html">2026-12-10</a></div>
+    </section>
+
+    <footer class="site-footer">
+      自動生成時間：2026-12-19 10:27 CST · 純靜態網頁（無追蹤器、無後端金鑰）
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const root = document.documentElement;
+      const toggle = document.getElementById("themeToggle");
+      if (localStorage.getItem("brief_theme") === "light") {
+        root.classList.add("light");
+      }
+      toggle.addEventListener("click", function () {
+        root.classList.toggle("light");
+        localStorage.setItem("brief_theme", root.classList.contains("light") ? "light" : "dark");
+      });
+
+      const buttons = document.querySelectorAll(".filter-btn");
+      const sections = document.querySelectorAll(".category-section");
+      buttons.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          const target = btn.getAttribute("data-filter");
+          buttons.forEach(function (b) { b.classList.remove("active"); });
+          btn.classList.add("active");
+          sections.forEach(function (sec) {
+            const match = target === "all" || sec.getAttribute("data-category") === target;
+            sec.classList.toggle("hidden", !match);
+          });
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

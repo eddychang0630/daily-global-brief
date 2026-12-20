@@ -1,0 +1,176 @@
+{
+  "date": "2026-12-20",
+  "executive_summary": "全球地緣政治衝突加劇，中東與歐洲安全情勢緊繃，同時美國科技巨頭與半導體供應鏈在AI狂潮下持續面臨能源、法規與跨國投資的重大挑戰。",
+  "top_highlights": [
+    "川普涉台言論引發國際譁然，外媒高度關注台海動態與半導體供應鏈走向。",
+    "土耳其東部發生規模5.8強震造成部分災情，南桑威奇群島也錄得同規模地震。",
+    "伊朗將海上衝突擴大至荷姆茲海峽以外，單日多艘油輪遭襲使全球能源供應面臨威脅。"
+  ],
+  "sections": [
+    {
+      "category_id": "disasters",
+      "items": [
+        {
+          "title": "土耳其東部發生規模5.8地震",
+          "summary": "土耳其東部埃尔吉什地區附近於當地時間發生規模5.8強震，震源深度10公里，當地政府與救援機構已緊急展開災情評估與應變。",
+          "why_it_matters": "地震可能對當地基礎設施造成結構性損害，並引發區域能源與交通運輸的中斷疑慮。",
+          "region_tag": "土耳其",
+          "source_name": "USGS Earthquakes",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn",
+          "importance": 4
+        },
+        {
+          "title": "南桑威奇群島發生規模5.8地震",
+          "summary": "南桑威奇群島附近海域發生規模5.8地震，震源深度10公里，所幸該區域人煙稀少，目前未傳出重大災情或人員傷亡。",
+          "why_it_matters": "雖未直接影響主要人口稠密區，但頻繁的高規模地震顯示全球板塊活動仍處於活躍期。",
+          "region_tag": "全球",
+          "source_name": "GDACS Global Disasters",
+          "url": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583448",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "category_id": "geopolitics",
+      "items": [
+        {
+          "title": "伊朗海上衝突外擴至荷姆茲海峽外",
+          "summary": "伊朗在荷姆茲海峽以外的海域擴大軍事行動，針對多艘停泊中的油輪發動攻擊，導致單日多艘油輪受創，嚴重衝擊波斯灣航運安全。",
+          "why_it_matters": "中東海上衝突升級可能直接推高全球原油運輸成本，並對國際油價與全球供應鏈穩定造成強烈衝擊。",
+          "region_tag": "中東",
+          "source_name": "New York Post",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQVVjUzNMajJNVk82NDdoVXRYNWlvRDJORGNHMzhMXzNjYnJ0VHF3dmlCWE5yekM3MjFLaTRzUm0zNkpkOWFyNnNxVllHZGNkallzem40NmNIMTgxYXlYcG1GN2F6aUtid01UT055akg1ajJCcUVLRUdobC16LW9yekxFSXFPRUVkQkxDRG9vNk1tc3c2aUUxeUl4VmxqcVhwNXc?oc=5",
+          "importance": 5
+        },
+        {
+          "title": "美國指控俄羅斯情報局策劃塞爾維亞工廠爆炸",
+          "summary": "美國官方與智庫指出，俄羅斯軍事情報機構涉嫌策劃今年歐洲多起破壞行動，其中包括塞爾維亞工廠的致命爆炸案，引發歐洲高度警戒。",
+          "why_it_matters": "顯示俄羅斯對歐洲展開混合戰爭的頻率增加，升高歐盟與北約成員國的地緣政治對抗風險。",
+          "region_tag": "歐洲",
+          "source_name": "The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVnZYaVAxR3NJM1prWlQ5Z3BlbXVINDdiNEZ4V3hQZkZCd1pnVHFmQ2Q1bGNkUV9KWVlNMms1dzF2WHBSSm5fNzRHOU92SjFfQlFrWGFQcjJvY0lGSkpHVkJsdlFPVXlHRmZsN3RpRF9NX2F0TldjX25rOGNoSUs1bTZMR0IxdmZ1OVhvM0FldEltOWVwTUJVWg?oc=5",
+          "importance": 4
+        },
+        {
+          "title": "法國部署7萬名警察應對生活成本示威",
+          "summary": "法國因生活成本高漲爆發大規模抗議活動，政府緊急部署7萬名警察維持秩序，全國各地仍發生警民衝突與數百人遭逮捕的情況。",
+          "why_it_matters": "歐洲多國面臨通膨與經濟壓力引發的社會動盪，可能進一步削弱主要歐元區國家的政治穩定。",
+          "region_tag": "歐盟",
+          "source_name": "The Washington Post",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPU0xoN3lKUmVOaEdXc0J4MWN6bDI0ZllETEVGczhyajhMWnRUWGc5REpIUWEyVkhDNXRnN3ZpZjh5bUlLMzJCX2J1OHAzMlZZUGJCWnl2WWowZjNkd2RhSURzSTJaSUtMRDhwZ1ZVdG50eVRXcUlrenRzekV4Rm5rZ0xDX1hzRkVEMnRWSndtRk9Rb0lMQl9sWGtTNGF4bDZYSXpUZ1BkdDd1LXVBS1E?oc=5",
+          "importance": 4
+        }
+      ]
+    },
+    {
+      "category_id": "ai_models",
+      "items": [
+        {
+          "title": "Google 推出全新 Gemini 智慧代理",
+          "summary": "Google 正式發表全新升級的 Gemini 代理模型，具備更強大的自主執行與多步驟規劃能力，旨在拉開與市場競爭者的差距。",
+          "why_it_matters": "標誌著AI模型正式從單純對話助理邁向高度自主化的Agent新時代，將加速企業與消費端的應用落地。",
+          "region_tag": "美國",
+          "source_name": "Google",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1gycjdPWU5SLVdDcFpweHgxV3BwYldZTTZtdENtRGM1Y3MtOF9RY3otcTN2SmFPbWhxV1NQWUlEdDlFZTN5MWtHNkxTWkRGQ3lwUGNIdUJUblE1R1ZaY1RmSGVfOXdoRVJSRDZDQkhvamh4UEMwZ1NoeDNZZXRuQQ?oc=5",
+          "importance": 5
+        },
+        {
+          "title": "Anthropic 的 Claude 支援自訂 iPhone 小工具",
+          "summary": "AI新創 Anthropic 宣佈旗下 Claude 服務迎來更新，現在允許使用者直接利用 Claude 打造專屬的 iPhone 桌面小工具。",
+          "why_it_matters": "提升AI模型在行動裝置上的易用性與個人化體驗，擴大其在終端消費市場的滲透率。",
+          "region_tag": "美國",
+          "source_name": "Mashable",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9GQkZCT0RHb240OE95SFpOQ1FHSlVxWjZNVG5VTDBEMk1PeS1IaTlVNy1BR0lIX0FQQy1RaVBoN244amkwR1VJcXBpam8xN1VVYTg3cnkzTDRYejIyRS0wcThQZ24?oc=5",
+          "importance": 4
+        },
+        {
+          "title": "OpenAI 發布支援全雙工視訊的 GPT-Live-1.2",
+          "summary": "OpenAI 正式推出 GPT-Live-1.2 模型，主打支援即時全雙工視訊互動功能，讓AI能夠以極低延遲進行流暢的影音雙向對話。",
+          "why_it_matters": "多模態即時互動技術的突破，將大幅改變遠距教育、客服及娛樂產業的互動模式與算力需求。",
+          "region_tag": "美國",
+          "source_name": "OpenAI",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HMGFwSXJlaGdjcTh2Q01aVkR4QnhUMnRpejMwajNTdnhVeENZTUlSbEstb1pKZ2M2Vl9NX1VFNXljZHFnQ3ExWTRURmJOeXhBWkoxTXRhMmtobllzbENV?oc=5",
+          "importance": 5
+        }
+      ]
+    },
+    {
+      "category_id": "tech_ai",
+      "items": [
+        {
+          "title": "德州將提供資料中心數十億美元稅收優惠",
+          "summary": "德州政府計畫在未來兩年內提供高達66億美元的銷售稅減免，藉此吸引大規模資料中心與人工智慧算力基礎設施進駐。",
+          "why_it_matters": "美國各州正積極爭奪AI算力基建版圖，此舉將吸引更多科技巨頭前往德州佈局，但也將考驗當地的電力供應。",
+          "region_tag": "美國",
+          "source_name": "The Texas Tribune",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQanJuVDZZVW5oTnUzZ2ZuSEVnZDFodm84U3VNYnhGWjV6YS1YWTRDenRZQ2x2NmZhcUQ4M3JZOWlCTWFyQlJNRGtEcUNYVzNFTXNhZTRIa1ZpWnowS1lhbHhiY3p4bEN5aVhGUEFGWGxDaWVBTmRmMEFKREtOVm13aW03cVBjbUFLbG5DNHVNWldESWJjNWQ2S19OUVVGdWc?oc=5",
+          "importance": 4
+        },
+        {
+          "title": "美光因消費市場疲軟與法規隱憂股價下滑",
+          "summary": "記憶體大廠美光股價面臨下行壓力，市場分析指出，主要受到傳統消費性電子市場需求疲弱以及即將到來的資料中心新規影響。",
+          "why_it_matters": "反映出半導體產業在AI晶片高度成長的同時，傳統終端需求與政策監管仍為其帶來不確定性。",
+          "region_tag": "美國",
+          "source_name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNN1hBazB1UW96RGNvb251T003bTlOZ1Fkcm05S3NneTVqT1VnNmRTeUdvVVoyU2dUNjA5RnpGZTFMVFZGelBpRW5xdU15ZS1teXh1Qlo2bTlOeGxwUERheDVfNlpYdHhWa0ozSFBhM254NnlPdERScTdwYlF6WGhUTEd3UU9qRE02a3YtV3J2dGttM3JUa0E1Mm5NRk0zQkVQbnlHVVdUMWVkc285UTlwMkR3?oc=5",
+          "importance": 4
+        }
+      ]
+    },
+    {
+      "category_id": "markets_finance",
+      "items": [
+        {
+          "title": "標普500指數突破7300點推升市場行情",
+          "summary": "美股標普500指數展現強勁動能，成功突破7,300點大關，華爾街對於年底前的「聖誕老人行情」抱持高度期待。",
+          "why_it_matters": "顯示美國經濟與大型科技股動能依舊強韌，帶動全球資本市場風險偏好回溫。",
+          "region_tag": "美國",
+          "source_name": "Mena FN",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE90SjN1cjRoR1cxRV8xa3Iyb3ZrdFhCd3NORTJDMnRNNTZrSldNQ3hWa1FZbS1LX3R6cEdKQUFnOWxrR01yQWxwR19zbks2dmVqdVNock9ST2s0c2xzR21YREtVNkxhX3NSTk4yb2xybzlxaEhXdl9wNmVLTmJ0R00?oc=5",
+          "importance": 4
+        },
+        {
+          "title": "聯準會政策與通膨數據持續施壓日圓匯率",
+          "summary": "受美國聯準會利率走向與最新通膨數據影響，美元兌日圓匯率持續承壓，日本央行面臨是否進一步調整貨幣政策的壓力。",
+          "why_it_matters": "日圓持續走弱影響全球外匯市場波動，並牽動日本進口成本與國內通膨走勢。",
+          "region_tag": "日本",
+          "source_name": "StoneX",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONVdMOUp6Wi1IVUNGTzhVTWJSLUd2RjFVc256T2haS0NKOURYb3dfYUZQN3NlM2c4bDdGSERjcjZYUzJob1ZYdGZDY2tSNjlWNVIzUFhVanVaNWFqMFFMYllwOXdrbm4tSGcweElHYXlmcC1kcVh1M3RCSG54Y0ZKZ0hwemhoaHM5QUswQXcxc0x5ek5UR2plWWFWekF5SUlmWmZJZlVERXF3c3E2TkQ2UGhR?oc=5",
+          "importance": 4
+        },
+        {
+          "title": "美銀點名資安股為抗衡AI風險的穩健資產",
+          "summary": "美國銀行分析師指出，隨著AI工具普及同時被駭客濫用，資安類股成為不論AI支出加速或放緩皆能穩健獲利的逆向交易首選。",
+          "why_it_matters": "在AI安全威脅日益增加的背景下，資安產業有望成為資本市場追捧的防禦型成長標的。",
+          "region_tag": "美國",
+          "source_name": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "category_id": "taiwan_global",
+      "items": [
+        {
+          "title": "外媒高度關注川普涉台言論引發之爭議",
+          "summary": "美國總統當選人川普近期關於台灣的言論遭到國際媒體與跨黨派議員批評，認為其用語模糊且可能對台海安全釋放錯誤信號，我外交部也發聲澄清。",
+          "why_it_matters": "美國政壇對台論述的轉變牽動印太地緣政治敏感神經，備受國際社會與台灣高度關注。",
+          "region_tag": "美中",
+          "source_name": "The Independent",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQnZIUDhaVjZ6SWpiMlJxLTJSb1ByaU1rTUpmZ3NHREpDbnhsOUhUTlUyMlFKQW1fXzBuSUFHd0YxSkotc2lmU0h6STlzM25RcWZmbU9hSEZjbHRHdjFScGhOa1NQajZWOS0wbmo4alBxdldDczI5V1ZKc2J3X3AxUktCY0RaajYwNWhLek9YRjJxSnhNODd3eENkQnNHMXZwdHV6WFRscUxYSkt4dUE?oc=5",
+          "importance": 5
+        },
+        {
+          "title": "外媒解析台積電亞利桑那州廠轉型晶片重鎮",
+          "summary": "外媒深入報導台積電在美國亞利桑那州鳳凰城的大規模投資與建廠進展，指出其正逐漸將當地形塑成為美國本土的微晶片製造中心。",
+          "why_it_matters": "凸顯台灣半導體供應鏈在全球地緣政治與美國本土製造重組中所扮演的核心關鍵角色。",
+          "region_tag": "美國",
+          "source_name": "Axios",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5zcDNmWTNpZ2ktcHFLMGtYOFFodm5iY0tELWVYQm9QNVNqbmQweTI2RWhEX3o3YmJqYjhCLUt2TmVPSXgtZG5DVEFrRElsaU02VzJOMWh3Ym9EVVowd1BaZndZcjVjZlJZSnpRMm80MGt3Vzl0NWlGdEtqTQ?oc=5",
+          "importance": 5
+        }
+      ]
+    }
+  ]
+}

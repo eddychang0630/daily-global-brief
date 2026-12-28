@@ -1,0 +1,176 @@
+{
+  "date": "2026-12-28",
+  "executive_summary": "美國總統川普警告晶片出口限制恐引發台海危機與世界大戰，加上聯準會政策走向與地緣政治動盪，牽動全球金融市場敏感神經。",
+  "top_highlights": [
+    "川普警告對中晶片出口限制法案恐加速中國攻台並引發第三次世界大戰",
+    "聯準會面臨川普強烈抨擊要求降息，市場緊盯最新會議紀錄指引總經走向",
+    "烏克蘭宣布首次成功使用國產彈道飛彈打擊俄羅斯境內目標創下里程碑"
+  ],
+  "sections": [
+    {
+      "category_id": "disasters",
+      "items": [
+        {
+          "title": "巴布亞紐幾內亞外海發生規模5.8強震",
+          "summary": "美國地質調查局指出巴布亞紐幾內亞卡維恩西方海域發生規模5.8地震，震源深度10公里，目前暫無重大災損傳出。",
+          "why_it_matters": "鄰近島嶼震感明顯，所幸震央位於海域且PAGER評級為綠色，未對區域經濟與關鍵基礎設施造成嚴重衝擊。",
+          "region_tag": "大洋洲",
+          "source_name": "USGS Earthquakes",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wl",
+          "importance": 3
+        },
+        {
+          "title": "美國加州洛杉磯郡再次傳出野火災情",
+          "summary": "美國加州洛杉磯郡在年末佳節期間再度傳出新的野火災情，當地消防單位與緊急應變人員正全力投入灌救與警戒。",
+          "why_it_matters": "加州頻繁的野火威脅當地居民生命財產安全，並再次引發外界對美國西岸極端氣候與防災體系的關注。",
+          "region_tag": "美國",
+          "source_name": "Sacramento Bee",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB0SDY5LUQyVXRqRXpMcnNwNWxJY2VJZ3JMV2VnU3JKRHN0YUxMMkJzN0JnMWEzY2RZcGQ0VlhVSHV6bFNZMG1iVk9Lc0pfay1iTnd5c2pZVUZUQ3U2V09TcGsxbWZONmduZ0JkVTItVHc2cU5v?oc=5",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "category_id": "geopolitics",
+      "items": [
+        {
+          "title": "烏克蘭首度使用國產彈道飛彈打擊俄境",
+          "summary": "烏克蘭總統澤倫斯基宣布，烏軍已成功在實戰中運用國產彈道飛彈與巡弋飛彈打擊俄羅斯境內目標，達成年末戰略里程碑。",
+          "why_it_matters": "顯示烏克蘭在軍工自主與長程打擊能力取得重大突破，對未來戰局發展與區域安全形勢將帶來深遠影響。",
+          "region_tag": "俄烏",
+          "source_name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+          "importance": 5
+        },
+        {
+          "title": "新加坡成為首個針對輝達晶片醜聞立案國家",
+          "summary": "新加坡當局正式對涉及輝達晶片走私醜聞的 Megaspeed 公司展開刑事指控與調查，該案同時牽涉前高層與執行長黃仁勳的傳聞。",
+          "why_it_matters": "突顯全球各國對高階人工智慧晶片出口管制與供應鏈合規的審查日益嚴格，亞洲金融樞紐的監管壓力升高。",
+          "region_tag": "新加坡",
+          "source_name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+          "importance": 4
+        },
+        {
+          "title": "流亡前總理哈希娜計畫返國 孟加拉高度戒備",
+          "summary": "面臨死刑指控的孟加拉遭到罷黜的前總理哈希娜計畫從印度返回國門，當局已嚴陣以待並表明將在其入境時立即予以逮捕。",
+          "why_it_matters": "此舉恐激化孟加拉國內政治動盪與抗爭衝突，牽動南亞地緣政治秩序與區域安全穩定。",
+          "region_tag": "南亞",
+          "source_name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina?traffic_source=rss",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "category_id": "ai_models",
+      "items": [
+        {
+          "title": "Google 為 Gemini 增設密碼學防護安全網",
+          "summary": "Google 宣布為 Gemini 模型推出專屬的密碼學防護機制，防止該人工智慧被濫用於破解加密技術與資安防線。",
+          "why_it_matters": "繼 Anthropic 與 OpenAI 之後，Google 也全面緊縮 AI 模型在密碼學與資安攻擊上的能力，反映科技巨頭對模型安全控管的高度重視。",
+          "region_tag": "美國",
+          "source_name": "SiliconANGLE",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPanJjLV9FUlFhUU9ZU2lSaHFEY3ZEWkVDREU3cjNnaGFvQVhaOS16VzgtUWtFa3dfV1prZkxOY0ZkeWVvelBLMkp2TGx5bS1pRGZ2ZXgxSEFtSHNTemhrc3NHR0p4a0xqRXNYd1d4aW84cngtSFFSS1ZZc1YwbEFHNFlnNXF2WmRIaHMxVWFHUVhOdFFFUFFweXlIdVgxcDBKYnBtVENfeHpsdmdoczhHNmpzMUlvckpu?oc=5",
+          "importance": 4
+        },
+        {
+          "title": "法國人工智慧獨角獸 Mistral AI 驚傳遭黑客攻擊",
+          "summary": "法新社報導指出，法國著名的 AI 巨頭 Mistral AI 在今年 11 月曾遭受網路攻擊，相關資安事件引發歐洲科技界關注。",
+          "why_it_matters": "歐洲自主 AI 發展的核心企業遭遇資安威脅，凸顯全球算力與模型研發機構正成為國際駭客組織的重點攻擊目標。",
+          "region_tag": "歐盟",
+          "source_name": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOS2dINm84VnJMMFE3WnVJazFOSDN2R1VfUGVFU1JCY1lzdXlXWDZSYzdLM0lLLWliYllzekE2NFJMaFE2amtpdldXUFRLeS1qSVM2Q1diWkt1MDdvZ3QtajRLNUdkbHo3YnRCSFItcEFidHktYTJoVVA0bmpXRjdIMmx2VF9NT3VFaXFPTl93OHkyR1RxMnhoQ09aVmFJc1U0WldzWmtKeENXaHpoalQ4d1Rn?oc=5",
+          "importance": 3
+        },
+        {
+          "title": "螞蟻集團 AI 團隊加入全球行列抵制 Anthropic",
+          "summary": "中國螞蟻集團旗下的人工智慧團隊跟進全球多方勢力，採取技術手段阻止 Anthropic 模型存取與使用其平台資料。",
+          "why_it_matters": "中美科技競爭在基礎模型與資料生態系層面持續深化，跨國 AI 陣營的互不信任與防禦壁壘正逐漸成形。",
+          "region_tag": "中國",
+          "source_name": "South China Morning Post",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONDgxQW9XbUk4ZUNuR1BQY1NuRzR2cDl3b1lGMmdVUFR3RFNqOXdGdjFrcEJZSFBHdU5HQU04Zm5IS1c0RjNNOEdpVFY2S2FNVHp5RFlLLUc4OU8zY1NRM0VDVHlSOTVha2dRYW9VQUN1VlZfTHRqaWM3QjRweVFsazVRNXM5d2FHRjhjMW9BNmlZQ0hDNkhSNUFzQk1nZ2tNdjMtVFBJRTFLbWNWWDZJdUp1T0ZfUUQ3emRoaWhBS1NkQ2lpNVHSAcYBQVVfeXFMTTVCYXJBV3loTWpRQmY0VXhHMmVmUXhMVGNkVGdQMElNZU15Z3JEcURWRHZCTVhRdTQwajRDR2Q5WS1qVXVaUHk2ZjZqTjRhTUk5TkpQaUFGTUVmUDlBaEx3UFZPejUtOUtURVlaVm92MzJxeGtmRElQR0NVc3g3ZTlrUmFRNWx2cld5RE92M244akdtckxNYzNXMnd2a19uMWpqZkRvaHNJc3dtTlFMaWNOQ1I3akYxMjVkMmNWSTRwVnZ1aFFR?oc=5",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "category_id": "tech_ai",
+      "items": [
+        {
+          "title": "輝達 AI 晶片耗用全球極紫外光產能達九成",
+          "summary": "最新統計顯示，輝達的高階人工智慧晶片已耗用全球高達 6% 至 9% 的極紫外光（EUV）微影設備產能，遠高於 2023 年的 1%。",
+          "why_it_matters": "凸顯 AI 晶片需求對半導體先進製程產能的極度擠壓，並牽動全球半導體設備供應鏈的資源配置與擴產動能。",
+          "region_tag": "全球",
+          "source_name": "Hacker News Top",
+          "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+          "importance": 5
+        },
+        {
+          "title": "外媒解析中國電動車對美國市場的深層威脅",
+          "summary": "產業分析指出，中國電動車產業的快速崛起與全球擴張，已對歐美傳統汽車工業構成結構性威脅，促使各國加強貿易防禦。",
+          "why_it_matters": "電動車與綠能供應鏈的競爭已成中美貿易博弈的核心戰場，直接影響跨國車廠的全球戰略與美中經貿關係。",
+          "region_tag": "美中",
+          "source_name": "The Verge",
+          "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+          "importance": 4
+        }
+      ]
+    },
+    {
+      "category_id": "markets_finance",
+      "items": [
+        {
+          "title": "川普砲轟聯準會為美國最大敵人並要求降息",
+          "summary": "美國總統當選人川普公開重砲抨擊聯準會是國家最大的危險敵人，並再度施壓要求聯準會大幅調降利率水準。",
+          "why_it_matters": "白宮與央行的緊張關係恐干擾貨幣政策獨立性，對美股走勢、美元匯率以及全球總經環境帶來高度不確定性。",
+          "region_tag": "美國",
+          "source_name": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+          "importance": 5
+        },
+        {
+          "title": "日本三大巨型銀行重金押注印度信貸市場",
+          "summary": "日本大型銀行集團看好印度經濟成長潛力，正投入數十億美元布局印度的信貸與金融服務市場，積極擴大南亞版圖。",
+          "why_it_matters": "日本金融資本正加速轉向高成長的印太新興市場，反映全球資金在供應鏈轉移趨勢下的策略重組。",
+          "region_tag": "日本",
+          "source_name": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+          "importance": 4
+        },
+        {
+          "title": "匯豐銀行在香港收緊房地產貸款審查",
+          "summary": "匯豐銀行針對香港地產市場採取更嚴格的信貸緊縮措施，對多家中國開發商發起清盤呈請並增加個人房貸訴訟。",
+          "why_it_matters": "反映國際大型銀行對房地產市場風險的擔憂加劇，並對香港房市與中資房企的融資環境形成進一步壓力。",
+          "region_tag": "香港",
+          "source_name": "Financial Times",
+          "url": "https://www.ft.com/content/4cc65452-7b63-4437-a2aa-cdaa52fc8145?syn-25a6b1a6=1",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "category_id": "taiwan_global",
+      "items": [
+        {
+          "title": "川普警告晶片出口法案恐引發中國武力犯台",
+          "summary": "美國總統當選人川普警告國會共和黨人，針對中國的嚴格晶片出口限制法案恐將促使中國加速犯台並引發第三次世界大戰，呼籲舉行緊急會議。",
+          "why_it_matters": "美國政壇對台海安全與半導體出口管制的辯論白熱化，直接牽動美中台三邊關係及台灣半導體產業的國際戰略定位。",
+          "region_tag": "美中",
+          "source_name": "Tom's Hardware",
+          "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNZHVTODI2Z3VTVFJzV3ZMSmJ3UHpDUy1NeUZNRW5HYmZIcW15eTRZWnBMYnFzbHhhVmljVXdjZjN2aEtLZ1lWbGNyOGRRS1EyQm5HaFAySWUyZ3J3US15UElsa2NSVHR6SnhGbXNYb3Y3Z3ZWUEtKWDBtM29fc3Ixb0U5SXUtUWNQM1c1Rm9pQ0Zva1gySjFZRWgwOTV6bDJDM1AyU0IzTlgzNXVJdHBFUlVFYU81Y0Jidnh5MlIxb0FEcUExeHUzZWFYWHk1UWhZXzFUVlZ3RjhibDNoeFhsRDFyNUxvYl9jUlhIcHBvcWZBY0JMS08xV0JnbXMzTjVyaHlrTVNyUXlQQjBNNks5eHFkRnVGaklLeC1aeFY3RWhxYXNsOEx4bGVnZHNucGdjN0JNUW1lOERpejQ?oc=5",
+          "importance": 5
+        },
+        {
+          "title": "台灣外海與離島發現疑似中國水下無人載具",
+          "summary": "外媒與台灣相關單位正積極調查近期在台灣周邊海域及離島漂流上岸、印有中國企業名稱的疑似水下無人無人機與偵測裝置。",
+          "why_it_matters": "凸顯台海周邊灰色地帶衝突與水下情資偵蒐的威脅加劇，引發國際社會對台海安全與海洋防衛的高度關注。",
+          "region_tag": "台灣",
+          "source_name": "ClashReport",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOd2VTclF2T21iM2VaVjZ0cVZUX3VvMUhrWC1nWTVFOE5ObXdNNUdEb0E4N1BOaEp6N2xwbDJoQXRPOWpKSU55ZVpzYjZoS1I1Y3hKazBEaDF2N3B0Y3BPUFhZQ2R3Vkh3UU8xUll3RHh4d256YnFvSEx4Qm4xT2NxUEtiMWl3M0NLYjR2dDdVNmJWSy1jYkhzMXhLV0JoQ1RwLXdDSVZFdml1MU1EakE?oc=5",
+          "importance": 4
+        }
+      ]
+    }
+  ]
+}

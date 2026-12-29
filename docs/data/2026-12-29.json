@@ -1,0 +1,176 @@
+{
+  "date": "2026-12-29",
+  "executive_summary": "美國對古巴發動精準軍事打擊引發國際強烈震盪，華爾街股市應聲收低，同時全球 AI 算力基建擴張與各地資料中心法規角力持續升溫。",
+  "top_highlights": [
+    "美國總統川普證實美軍對古巴海軍造船廠與無人機設施發動精準空襲，古巴嚴詞譴責並宣佈斷交。",
+    "俄羅斯承認上週有飛彈「無預警侵入」芬蘭領空並歸咎於技術故障，烏克蘭則持續面臨俄軍猛烈空襲。",
+    "歐盟民主黨派與台灣外交部強烈反彈川普近期將台灣視為談判籌碼與中國一部分的言論。"
+  ],
+  "sections": [
+    {
+      "category_id": "disasters",
+      "items": [
+        {
+          "title": "夏威夷基拉韋亞火山爆發 創下第59次熔岩噴發紀錄",
+          "summary": "夏威夷著名的基拉韋亞火山再度劇烈噴發，噴出高達200英尺的壯觀熔岩噴泉，被氣象與地質專家記錄為該火山活躍期中的第59次熔岩噴發Episode。",
+          "why_it_matters": "火山頻繁活動對當地觀光及居民安全構成挑戰，地質監測單位持續高度戒備，評估其對區域航空安全與地表環境的長期影響。",
+          "region_tag": "美國",
+          "source_name": "The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMjZ6TWh5YkNYSTc3dnlUenFHeWhvVXlCLWlDWkVQdTBsbjZUaE50OTA5Tmg2WFptdnVCeXotclN4ajdZTlpxTnRBRFVoZkpNOEQ2dks2Tl90dnFVc3U0aGFMZm9zQlZXdTlnNENYWjVHa1pWS3c0LW9EN0dqT056S3hmWTBFXy1UWFVDZk13Q3VZQjMz?oc=5",
+          "importance": 3
+        },
+        {
+          "title": "溫哥華島海灣罕見海泡泡海嘯 壯觀奇景引發熱議",
+          "summary": "加拿大溫哥華島海灣出現罕見的「一生難得一見」海泡泡海嘯奇觀，大量白色泡沫如巨浪般吞沒海岸與灣口，驚人畫面在網路上引發熱烈轉發與科學討論。",
+          "why_it_matters": "雖然此自然現象未造成重大災情，但其極端程度凸顯海洋氣象變化的多變性，吸引海洋學家進一步研究其形成原因。",
+          "region_tag": "全球",
+          "source_name": "SURFER Magazine",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9FdWdOWTQ0S01UUjBMdlNER210Z2sySmVkMUZTd3VzSk5EeDJuRVRMaXBycTBicjBfeWpUX2liNmZ0bTJpdW1NMEhTM0tmTng4VldUMkZIQzk1NjRDMkdMZFFwSFh0NHRIaHRqQkswRC1oMDZHSEE?oc=5",
+          "importance": 2
+        }
+      ]
+    },
+    {
+      "category_id": "geopolitics",
+      "items": [
+        {
+          "title": "美軍突襲古巴海軍設施引發全球震盪 古巴嚴詞譴責並宣佈斷交",
+          "summary": "美軍針對古巴首都哈瓦那的軍事設施發動精準空襲，川普政府強調此舉旨在消除直接威脅。古巴總統迪亞斯-卡內爾強烈痛批美國為帝國主義侵略，並宣佈與美斷交。",
+          "why_it_matters": "此舉重新喚醒冷戰時期的地緣政治張力，牽動拉丁美洲情勢與國際油市航運風險，並引發歐美盟友與俄中等國的高度關注。",
+          "region_tag": "美國",
+          "source_name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail?traffic_source=rss",
+          "importance": 5
+        },
+        {
+          "title": "普丁坦承俄羅斯飛彈上週誤入芬蘭領空 歸咎於技術故障",
+          "summary": "俄羅斯總統普丁公開承認，上週有一枚俄軍飛彈越境進入芬蘭領空，並將此事件定調為「非蓄意」的技術故障所致，引發北約邊境安全高度關注。",
+          "why_it_matters": "在俄烏戰事延燒之際，任何波及鄰近北約國家的越界事件都極度敏感，此坦承有助於降低立即擴大衝突的政治壓力。",
+          "region_tag": "歐盟",
+          "source_name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWWZoZ1pWZThpV09ZWmxxdTB0azBGdmd6dGJmdU16QldhVG0tcVJ4YTl3NVd2WnRwM05qTFQzdFFyTy1mYzA5ZjJXMmRmNXZsaTdWc1dKLWRnOGNYZnYzSGZvYlkyWFdRbmJkcTlpZTM5R05ORVVBcTk2QmdaQWRaaTN6VXhRZXE1cmdleTZXNXNyUQ?oc=5",
+          "importance": 4
+        },
+        {
+          "title": "哈希娜流亡後返國計畫受挫 孟加拉政局與印孟關係面臨考驗",
+          "summary": "孟加拉前總理哈希娜嘗試從海外流亡中返國遭到阻撓，這場失敗的返國行動不僅凸顯國內激烈的政治分裂，也讓印度過去對其政權的長期押注面臨嚴峻考驗。",
+          "why_it_matters": "南亞地緣政治版圖正經歷重組，孟加拉的政權動盪與對外關係轉變，將直接影響印度在南亞次大陸的戰略影響力。",
+          "region_tag": "全球",
+          "source_name": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9tdTVNU0dWaGdfRGItdlJsMWhSQml2bUszdFI2WjBtUDhyQmlXVUN0T3pVRHNIa2ExaFNJUlI5ZDB6NVdRV2loTWwtUEp6VU90SEdqYmZubmh5MDg?oc=5",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "category_id": "ai_models",
+      "items": [
+        {
+          "title": "Anthropic 宣佈移除 Claude 部分反詐欺測試機制 引發社群關注",
+          "summary": "AI 巨頭 Anthropic 近期在技術更新中移除了針對 Claude 模型的部分詐欺防範測試機制，引發科技社群與開發者對於模型安全性與審查標準調整的熱烈討論。",
+          "why_it_matters": "此舉反映出前沿 AI 模型在權衡使用者體驗、防範濫用與運算效能之間的不斷調整，也牽動整體產業對 AI 安全護欄的規範共識。",
+          "region_tag": "美國",
+          "source_name": "Hacker News Top",
+          "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+          "importance": 4
+        },
+        {
+          "title": "OpenRouter 平台推出無審查模型支援 滿足多元開發需求",
+          "summary": "AI 模型聚合平台 OpenRouter 正式上線針對無審查模型的支援服務，允許開發者更彈性地調用各類開源與閉源的大型語言模型，吸引大量技術社群關注。",
+          "why_it_matters": "這凸顯開發者市場對於模型內容限制與客製化權力的強烈需求，但也同時挑戰各大 AI 企業對於內容安全與合規治理的底線。",
+          "region_tag": "全球",
+          "source_name": "Hacker News Top",
+          "url": "https://openuncensored.com",
+          "importance": 3
+        },
+        {
+          "title": "Perplexity 推出創新基準測試工具 精準衡量前沿 AI 模型真實能力",
+          "summary": "Perplexity 發表全新以詞彙猜測與互動為基礎的評測機制，旨在更準確地衡量當前各大前沿 AI 模型在邏輯、推理與細緻理解上的極限與效能表現。",
+          "why_it_matters": "隨著各家模型迭代速度加快，傳統基準測試面臨飽和，更精準的評測工具將成為企業與開發者挑選 AI 模型的關鍵依據。",
+          "region_tag": "美國",
+          "source_name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "category_id": "tech_ai",
+      "items": [
+        {
+          "title": "新加坡檢方正式起訴涉入輝達晶片走私案企業 涉案金額高達上億美元",
+          "summary": "新加坡當局正式對涉及輝達 AI 晶片黑市轉移的企業 Megaspeed 提出刑事指控，指其涉嫌非法轉移價值約 1.62 億美元內含輝達晶片的伺服器設備。",
+          "why_it_matters": "此案顯示全球各國正加強對高階 AI 晶片供應鏈與出口管制的執法力度，防範敏感半導體技術透過第三地流入遭禁國家。",
+          "region_tag": "全球",
+          "source_name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+          "importance": 4
+        },
+        {
+          "title": "紐約州宣佈實施大型資料中心限令至 2027 年底 緩解電网負荷",
+          "summary": "美國紐約州官方基於電力供應與環保考量，正式宣佈在 2027 年底前對大型 AI 資料中心的擴建與設立實施嚴格限制措施，引發科技界與能源商熱議。",
+          "why_it_matters": "AI 算力爆发帶來的龐大電力需求正與地方電網負荷產生劇烈衝突，此政策可能促使科技巨頭加速尋找核能或分散式綠能解方。",
+          "region_tag": "美國",
+          "source_name": "The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ROWxLRkFmUGhkQmJHbGh6Z1Z4SEI0MnhIa2VOemg1YllacU5KUDAwa2NDU1o0Sy04YjVfc0J1aDZoT29sLXV6SnVXOXpCMFBmeUpuU2w3VTdpbURUcnhQUzh1RTZCV0F3dXZESWxrOVlRRGlkTzRJMzBpVkw?oc=5",
+          "importance": 4
+        }
+      ]
+    },
+    {
+      "category_id": "markets_finance",
+      "items": [
+        {
+          "title": "美軍空襲古巴打擊市場風險胃納 華爾街股市全面收低",
+          "summary": "受到美軍無預警空襲古巴並引發地緣政治緊張升溫影響，投資人風險意識升高，導致華爾街股市在假期交投中全面收低，美元走強而大宗商品價格回落。",
+          "why_it_matters": "突發的地緣政治黑天鵝事件干擾了美股年底前的多頭氣勢，投資人正重新評估 2027 年初的全球總經與通膨走勢。",
+          "region_tag": "美國",
+          "source_name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5",
+          "importance": 5
+        },
+        {
+          "title": "中國 A 股與科技類股經歷慘烈一年 滬深 300面臨疫情以來最大年度跌幅",
+          "summary": "受內部房地產低迷與科技監管、貿易摩擦多重夾擊，中國股市在 2026 年遭遇嚴峻的科技股拋售潮，滬深 300 指數創下自疫情爆發以來最大幅度的年度滑落。",
+          "why_it_matters": "中國資本市場的持續疲弱反映出結構性經濟轉型的陣痛，也對全球新興市場投資情緒及外資配置策略帶來深遠影響。",
+          "region_tag": "中國",
+          "source_name": "Financial Times",
+          "url": "https://www.ft.com/content/170875c3-557b-4b06-a8a9-0150c325d6c0?syn-25a6b1a6=1",
+          "importance": 4
+        },
+        {
+          "title": "古巴衝突隱憂牽動海灣能源出口 天然氣價格因供應鏈擔憂走跌",
+          "summary": "由於美國對古巴採取軍事行動引發加勒比海航運與能源運輸安全的疑慮，加上溫暖氣候預測，天然氣價格出現波動，市場正密切關注後續供應鏈瓶頸。",
+          "why_it_matters": "能源通道的安全直接牽動全球通膨命脈，任何加勒比海或中東航運的干擾都可能迅速轉嫁至終端能源與製造業成本。",
+          "region_tag": "全球",
+          "source_name": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "category_id": "taiwan_global",
+      "items": [
+        {
+          "title": "歐洲民主黨派公開向川普喊話 強調台灣絕非地緣政治談判籌碼",
+          "summary": "針對美國前總統川普近期涉台言論引發的爭議，歐洲民主黨派公開表態並向華府喊話，強調台灣是民主陣營的重要夥伴，絕不能成為大國交易的籌碼。",
+          "why_it_matters": "此舉顯示歐洲政壇對台海和平與民主供應鏈的高度重視，並試圖在美中大國博弈中捍衛台海現狀與國際法治。",
+          "region_tag": "歐盟",
+          "source_name": "Taiwan News",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE52cnlMVVhNZ3Y3eE1ZUGdjZkdqMWJVVzlpTHhtQlpnY3VUVzJlb3B6dlU0a0hsMEVYaHotUDlueXQ5TWZQbFZ0TW1jVFN6b1p4TUNiMw?oc=5",
+          "importance": 4
+        },
+        {
+          "title": "經濟部訂下雄心目標 台灣力拼 2031 年矽光子全球市佔率過半",
+          "summary": "外媒與國內財經媒體關注台灣產業動向，經濟部正式宣佈積極佈局次世代半導體技術，目標在 2031 年前讓台灣在矽光子（Silicon Photonics）全球市場佔有率達到 50%。",
+          "why_it_matters": "矽光子技術是突破 AI 晶片傳輸瓶頸與降低功耗的關鍵，台灣若能成功搶佔過半市佔，將進一步鞏固其在全球半導體與 AI 硬體供應鏈無可取代的霸權地位。",
+          "region_tag": "台灣",
+          "source_name": "Taipei Times",
+          "url": "https://www.taipeitimes.com/News/front/archives/2026/12/29/2003870250",
+          "importance": 4
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "date": "2026-12-31",
+  "executive_summary": "全球地緣政治持續震盪，聯準會會議紀要暗示未來可能擴大升息，同時印尼爪哇外海發生規模 6.1 強震，各界高度關注總經通膨隱憂與人工智慧供應鏈安全。",
+  "top_highlights": [
+    "聯準會公布最新會議紀要，顯示官員因通膨僵固而支持未來採取更積極的升息措施。",
+    "印尼爪哇外海發生芮氏規模 6.1 地震，所幸目前尚未發布海嘯警報且災情輕微。",
+    "五角大廈最新報告警告中國軍力擴張，外媒同步關注美軍對古巴行動對台海的潛在影響。"
+  ],
+  "sections": [
+    {
+      "category_id": "disasters",
+      "items": [
+        {
+          "title": "印尼爪哇外海發生規模 6.0 強震 深度 67 公里未發海嘯警報",
+          "summary": "印尼爪哇外海於今日清晨發生規模 6.0 的顯著地震，震源深度為 67 公里，鄰近地區如峇里島皆有感，所幸目前未傳出重大傷亡且無引發海嘯威脅。",
+          "why_it_matters": "印尼為亞太關鍵資源與航運要衝，此次地震雖未造成重大災情，仍提醒當地基礎設施與供應鏈需維持高度防災韌性。",
+          "region_tag": "印尼",
+          "source_name": "USGS Earthquakes",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9hv",
+          "importance": 4
+        }
+      ]
+    },
+    {
+      "category_id": "geopolitics",
+      "items": [
+        {
+          "title": "俄烏短暫 48 小時新年停火生效 雙方此前爆發密集飛彈與無人機互襲",
+          "summary": "俄羅斯與烏克蘭在經歷新一波大規模空襲與戰俘交換後，雙方同意實施為期 48 小時的新年短暫停火協議，預計將持續至元旦晚間。",
+          "why_it_matters": "短暫停火雖為戰火中的平民提供喘息機會，但雙方深層矛盾未解，區域能源供應與地緣緊張局勢仍隨時可能再度升溫。",
+          "region_tag": "俄烏",
+          "source_name": "The Guardian",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQd3pBR2tGYmVvQURvMDlzak5qVTJjU3NRdmhUY2NYeFpHQUZxMGJIYlFhSE9KaGFXbmdjUGNnLTR4REJya3Z6UGcyQW5qR1ljUjlJalhoTzhwNWIyNDlQV0xPWEJpZHpOT3B1cTBES1BpbnAzNXVmUmVmbkwwY2ktZEZRTFd5Vm1naC1Nc05RZ0Ricml0Ul9ZVGZjN1JiUlg5aWJJdWd3am94SWdkYnliSXNRZzZHTnIyQ3Fv?oc=5",
+          "importance": 4
+        },
+        {
+          "title": "葉門青年運動再襲沙烏地重要設施 葉門與利雅德爆發爆炸引發油價波動",
+          "summary": "葉門青年運動組織宣佈對沙烏地阿拉伯的港口、機場及發電廠發動無人機與飛彈攻擊，導致首都利雅德傳出爆炸聲響，並造成平民死傷。",
+          "why_it_matters": "中東局勢動盪直接衝擊國際原油供應鏈安全，中東地緣衝突未解已推動國際油價再度應聲上揚，加劇全球通膨壓力。",
+          "region_tag": "中東",
+          "source_name": "The Guardian",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVkxUOW9SamNvSzB2X1dGX0RCLVJUN0RpWS1jZGl3dmRiVl9uU0tZTGVJd0czR2Qtc3FXYzEyRVo4ZWlmbVBfRTFjZ1NrNXFSVzVWcC1maGN2ZFZyczRTUWs3OW9ydEhBLWFVVW1ia21qcTN4Z3dmNkNLX094Sm9pTS03dXRYYTJaSUNHZktnR012OGw2U2gtMThuLUJwekxtNnY1WndNUWE?oc=5",
+          "importance": 4
+        },
+        {
+          "title": "美國打擊古巴後金正恩放話北韓將部署更多長程飛彈",
+          "summary": "在美國對古巴採取軍事行動後，北韓領導人金正恩發表年底政策演說，公開譴責美國並揚言北韓將進一步加速部署長程飛彈。",
+          "why_it_matters": "美洲與朝鮮半島的地緣政治連鎖反應加劇，美朝對立升高恐進一步牽動東亞安全秩序與印太盟友的防衛部署。",
+          "region_tag": "北韓",
+          "source_name": "The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWm5NVEdXa3VXSW91Nmd3VmFfRzlKVzdhZ3F5VFl1aTNNZWNGOTJSZFJ3V1VtOWVQVHpxREFjY2l0Q3BvdXk0S0JodXIzbVl4c2l1ZWNXQjJpYUVMQXF0ZVBKMTFFR29QLTBjNGtUc1RrdTFLVW4xVThUNzJaXzVzVjh2YjlzUVJKWWc?oc=5",
+          "importance": 4
+        }
+      ]
+    },
+    {
+      "category_id": "ai_models",
+      "items": [
+        {
+          "title": "傳 Anthropic 於 Google 遭駭同期亦遭未遂駭客攻擊 科技巨頭安全拉警報",
+          "summary": "知情人士透露，人工智慧研發公司 Anthropic 在 Google 證實其 Gemini 4 模型程式碼遭聖誕駭客竊取的前後期間，也遭遇了未成功的網路入侵嘗試。",
+          "why_it_matters": "接連爆發的前沿 AI 模型遭受駭客窺探事件，凸顯全球頂尖人工智慧公司的核心原始碼已成為地緣網軍與惡意組織的主要目標。",
+          "region_tag": "美國",
+          "source_name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5",
+          "importance": 5
+        },
+        {
+          "title": "馬斯克澄清 SpaceX 停用 Anthropic 模型爭端 強調是自家主動切斷",
+          "summary": "針對外界報導 SpaceX 員工遭 Anthropic 斷開模型存取權限一事，馬斯克公開澄清並表示是 SpaceX 主動停止使用對手模型，雙方爭議引發關注。",
+          "why_it_matters": "矽谷 AI 巨頭與太空探索企業間的商業競合及技術依賴關係浮上檯面，反映出前沿 AI 模型在國防與航太應用上的敏感性。",
+          "region_tag": "美國",
+          "source_name": "The Next Web",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMnRFZGZyU2wzeFlMR3MyMzY0dTMtMlhkRExaQi1WaGRwVnFUU2dvbzUxTExDUi1EUHJ4bDNJV1NPVjZQOTRoSG1uYmFVRjlFNHMzRzhpdWtMZGZtM3ZIOUxHMW44TFlkZEJPWk5hT0RJbGVlemNJaUtuclBrTGVGeWUwUko?oc=5",
+          "importance": 4
+        },
+        {
+          "title": "外媒揭露馬斯克旗下企業涉嫌使用競爭對手 AI 模型訓練 Grok 引發爭議",
+          "summary": "美國媒體披露馬斯克的 xAI 與 SpaceX 團隊曾使用 Anthropic 的 Claude 模型來協助訓練自家 Grok 系統，引發業界對智慧財產權與模型訓練道德的討論。",
+          "why_it_matters": "大模型開發商之間的授權邊界與資料抓取爭議逐漸檯面化，對未來 AI 產業的開放政策與合規標準帶來重大考驗。",
+          "region_tag": "美國",
+          "source_name": "The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTHo3ZEZ5dGFTVEI4Vy04RlozYVltcTlqUW9Da0p1TnBpVUw3TldYb3VhTzc0bEdQaWYzNy1CZmNGZHJoczJNclNkbGk5OExScXJTZ0J6LXZlYmVRdGR3SFplOHZaWXZRSy12NTVLdDBTWl8xbU4zb2t0YVh5ajctS3NwejRoSDhFa3RPT1Q2blM?oc=5",
+          "importance": 4
+        }
+      ]
+    },
+    {
+      "category_id": "tech_ai",
+      "items": [
+        {
+          "title": "白宮正式簽署禁令 擴大禁止預測市場賭博涵蓋戰爭與死亡議題",
+          "summary": "白宮宣布總統已簽署新法案，進一步擴大商品期貨交易委員會（CFTC）對預測市場平台的監管範圍，嚴格禁止開設涉及戰爭與死亡事件的賭盤合約。",
+          "why_it_matters": "此舉旨在遏止高度敏感的災難與地緣衝突被金融化操作，對 Kalshi 與 Polymarket 等熱門預測市場平台的合規營運帶來直接衝擊。",
+          "region_tag": "美國",
+          "source_name": "The Verge",
+          "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+          "importance": 4
+        },
+        {
+          "title": "美國國安局警告企業加速升級加密技術 以防範未來 AI 破解風險",
+          "summary": "美國國家安全局（NSA）發布最新警告，敦促各大企業與機構加速推動網路加密技術的升級轉型，以因應未來人工智慧可能破解現有網路安全底層架構的威脅。",
+          "why_it_matters": "隨著量子運算與前沿 AI 能力迅速演進，傳統網路資安標準正面臨結構性挑戰，將迫使全球供應鏈與金融業提前布局次世代防禦技術。",
+          "region_tag": "美國",
+          "source_name": "Financial Times",
+          "url": "https://www.ft.com/content/6310144b-27b6-4157-816e-99761d277ee7?syn-25a6b1a6=1",
+          "importance": 4
+        }
+      ]
+    },
+    {
+      "category_id": "markets_finance",
+      "items": [
+        {
+          "title": "聯準會公布 12 月會議紀要 顯示官員因通膨僵固對未來升息持開放態度",
+          "summary": "美國聯準會發布 12 月 8-9 日的貨幣政策會議紀要，內容顯示由於通膨對抗陷入僵局，多位官員認為未來有必要採取更具侵略性或更激進的升息手段。",
+          "why_it_matters": "偏向鷹派的會議紀要暗示高利率環境恐將延長，直接導致美股年底交投清淡之際承受沉重賣壓，全球資本市場面臨資金收緊考驗。",
+          "region_tag": "美國",
+          "source_name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+          "importance": 5
+        },
+        {
+          "title": "中國製造業活動連續三個月收縮 官方非製造業 PMI 險守榮枯線",
+          "summary": "最新官方數據顯示，中國製造業景氣持續低迷並已連續三個月呈現收縮態勢，所幸非製造業商務活動指數微幅回升至 50，暫時止住連兩月跌勢。",
+          "why_it_matters": "中國經濟復甦動能依然疲弱，內需不足與房市低迷持續拖累全球商品需求，對亞太區域貿易與原物料市場構成潛在壓力。",
+          "region_tag": "中國",
+          "source_name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
+          "importance": 4
+        },
+        {
+          "title": "2026 年全球加密貨幣駭客損失暴增三倍 總竊盜金額突破百億美元新高",
+          "summary": "產業報告指出，2026 年全球因加密貨幣遭駭客攻擊造成的資產損失激增至創紀錄的 91 億美元，其中大型交易所與去中心化平台皆遭受嚴重打擊。",
+          "why_it_matters": "區塊鏈資安漏洞頻傳且規模急遽擴大，不僅打擊投資人信心，也促使各國金融監管機構加速研擬更嚴格的加密資產合規與防護法規。",
+          "region_tag": "全球",
+          "source_name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html",
+          "importance": 4
+        }
+      ]
+    },
+    {
+      "category_id": "taiwan_global",
+      "items": [
+        {
+          "title": "五角大廈警告中國軍事擴張加劇台海衝突風險 外媒高度關注美中動態",
+          "summary": "美國國防部最新發布的評估報告指出，中國持續推進的軍事現代化與針對性部署，正在顯著增加未來發生台海衝突的潛在風險，引發國際社會高度關切。",
+          "why_it_matters": "外媒頻繁示警北京對台軍事壓力，凸顯台灣在全球地緣政治與半導體供應鏈中的關鍵戰略地位，牽動美中台三邊的安全默契與嚇阻策略。",
+          "region_tag": "美中",
+          "source_name": "Semafor",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQamNtdXMyUXRiXzdxbm9kSDdsb05NQWYtVVc0eDBreWU4UjM1dGVmUzJ1bXlrYUgzc0kyTmgtYUx2U1VNV2llTm90Sk1RcnhzS3VDU0FzZnEwRTVJallNc3ZYX1ktRjRId3BiSFRPdzAzMUk4RnlWQnBqQ01NbGotb3EwUEIzUFJuRGtPQjdNTFRfZHF6M0JxZnVjaXE3ODVSa25FR2xmMFkxSnc3T044NHFDa1ZzTjg?oc=5",
+          "importance": 5
+        },
+        {
+          "title": "渣打集團最新投資策略報告指出：台灣為其全球布局中的核心進攻型押注",
+          "summary": "渣打銀行發布的亞太投資展望指出，在當前全球經濟與科技浪潮下，台灣被該集團視為最具成長潛力的「進攻型」核心配置，印度則作為防禦型布局。",
+          "why_it_matters": "國際金融機構持續看好台灣在科技供應鏈與半導體產業的獨特優勢，印證台灣在全球資本與高科技製造版圖中無可取代的經濟價值。",
+          "region_tag": "台灣",
+          "source_name": "CNBC",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSnlwT1BMdUREbXc5OGF6UTB5MmNsWjFsSEpxQUFUQy1RVlNjSXVtaW1BcEZ6dUlVRkZpQ3dRNFVHSkl2Q3JIcXVlNm5FSWJienp4N055Q2F6UVllVGc0dC1nZWNaY21acUp4dEpXWVp1VXQtbU9iWFVvNTlyOS1yTzRLQXBEQWRRZlEwMkFlb0JXSFRaS2g5SFFiVjQ5cmFZRkdkLW51NEY?oc=5",
+          "importance": 4
+        }
+      ]
+    }
+  ]
+}
